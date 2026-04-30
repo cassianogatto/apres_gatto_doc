@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+
+		<title>Gatto presentation</title>
+
+		<meta name="description" content="Doc qualification">
+		<meta name="author" content="Caspius">
+
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+
+		<link rel="stylesheet" href="css/reveal_alt.css">
+		<link rel="stylesheet" href="css/theme/Gatto.css" id="theme">
+
+		<!-- Code syntax highlighting --><!-- QUE PORRA É ESSA AQUI?!?  -->
+		<link rel="stylesheet" href="lib/css/zenburn.css">
+
+		<!-- Printing and PDF exports -->
+		<script>
+			var link = document.createElement( 'link' );
+			link.rel = 'stylesheet';
+			link.type = 'text/css';
+			link.href = window.location.search.match( /print-pdf/gi ) ? 'css/print/pdf.css' : 'css/print/paper.css';
+			document.getElementsByTagName( 'head' )[0].appendChild( link );
+            
+		</script>
+
+		<!--[if lt IE 9]>
+		<script src="lib/js/html5shiv.js"></script>
+		<![endif]-->
+	</head>
+
+<body>
+        
+<!-- MUITO IMPORTANTE É RETIRAR A CENTRALIZAÇÃO VERTICAL - COM O COMANDO ABAIXO center:false... ajustei lá embaixo também-->   
+        
+<script>Reveal.configure({ viewDistance: 5, center: false })</script>
+
+<div class="reveal">
+
+<div class="slides">              
+    
+<!--<section data-background="diversidade/capa_title.jpg",id="start2">    
+    <a style= "position: absolute; top:300px">  </a>
+</section>
+
+<section data-background="diversidade/capa_title.jpg",   id="title">
+<br> <br>
+        <h1 style="background-color:rgba(157, 203, 156, 0.59); font-size:55px"> Padrões de distribuições compartilhadas entre Aves amazônicas: inferências biogeográficas baseadas em congruência espacial</h1>
+    <br><br>
+                <p style="text-align: center; background-color:rgba(157, 203, 156, 0.59); font-size:30px"> Cassiano A.F.R. Gatto - Mario Cohn-Haft (orientador)</p>
+            <h2 style="background-color:#fff;font-size:23px"> Mario Cohn-Haft (orientador)</h2> 
+</section>-->
+<!-------------------- INTRO  ----------------->
+
+<section data-background="diversidade/subbosque-floresta-DSC_0433.jpg",          id="capa">
+    <br><br>
+    <h1 class="fragment" style="background-color:rgba(200, 255, 200, 0.50); font-size:55px"> Padrões de distribuições compartilhadas entre Aves amazônicas: inferências biogeográficas baseadas em congruência espacial</h1><br>
+    <p class="fragment" style="text-align: center; background-color:rgba(200, 255, 200, 0.50); font-size:30px"> Cassiano A.F.R. Gatto </p><br>
+    <p class="fragment" style="text-align: center; background-color:rgba(200, 255, 200, 0.50); font-size:27px"> Mario Cohn-Haft (orientador)</p>
+</section>
+    
+<section id="araucaria" data-background="diversidade/floresta-com-araucarias.jpg">
+<br><br><br><br>
+<h1 style = "font-size:50px; background: rgba(200,255,200,0.5)">INTRODUÇÃO</h1>
+</section>
+<section id="grimpeiro" data-background="diversidade/floresta-com-araucarias.jpg">
+    <h5 style="color: white; background-color: black">Introdução</h5>
+    <img style = "background-color: rgba(0,0,0,0.3)" class="fragment" width = "800px" src = "diversidade/grimpeirinho.png">
+    <img class="fragment" style = "background-color: rgba(0,0,0,0.3)" class="fragment" width = "700px" src = "diversidade/araucaria_grimpeiro_distribui%C3%A7%C3%A3o.png">
+    <ref style="position: absolute; bottom: 0px; left: 0px; background: rgba(200,255,200,0.5)">Mapas:Wrege etal 2009; E-Bird</ref>
+</section>
+
+<section data-background="diversidade/subbosque-floresta-DSC_0433.jpg"      id="spp_congruentes">
+    <h5 style="color: white; background-color: black">Introdução</h5>
+    <div class="fragment">
+    <img style = "background-color: rgba(0,0,0,0.3)"  width="800px" src = "figs_papers/aves_guiana.png">
+    <ref >Mapas:wikiaves.com.br; fotos: C.Gatto e Anselmo d'Affonseca</ref></div>
+</section>
+
+
+<!--<section data-background="madeira/vista-Rio-Madeira-Ilha-de-P.jpg"          id="varzea">
+    <h5 style="color: white; background-color: black">Introdução</h5>    
+</section>-->
+<section data-background="diversidade/Mocidade.jpg",          id="montanha">
+    <h5 style="color: white; background-color: black">Introdução</h5>
+    <br><br><br><br>
+    <p class = "fragment" style="background-color: rgba(255,255,255,0.75)"> <em>“[spatial] congruence […] should be optimized, while realizing that this criterion will most likely never be fully met” - Linder (2001)</em></p>
+    <p>If there is any basic unit of biogeography, it is the geographic range of a species.” - Brown, Stevens & Kaufman (1996).</p>
+</section>
+
+<!--                      -->
+<section id = "haffer-cracraft">
+    <h5 style="color: white; background-color: black">Introdução</h5>
+    <img style = "position: absolute; top:50px; left:100px" src = "figs_papers/Haffer_Cracraft_partial.jpg" width = "800px">
+    <h2 style="position: absolute;top:0px"> Análises não quantitativas</h2>
+    <div class="fragment">
+        <img style = "position: absolute; top:50px; left:100px"  src = "figs_papers/Haffer_Cracraft1.jpg" width = "800px">
+        <p style="position: absolute;top:320px; font-size:0.85em">"Insight" <em>versus</em> detecção objetiva de padrões </p>
+    </div>
+    <ref> Haffer 1969; Cracraft 1985</ref>
+<aside class="notes"> TIRAR PEDACINHO DE LEGENDA DA FIGURA - distrai
+    um mesmo conjunto de dados pode levar a interpretações distintas dos possíveis fenômenos responsáveis
+    por um lado o foco na identidade e relacionamento entre as áreas, típico da biorreg
+    por outro o foco nos em grupos de espécies respondendo similarmente a processos graduais
+    </aside>
+</section>
+    
+<!-- EXCLUDED STUFF  -->
+<!--      
+<section id="intro1a"  data-background="">
+    <h5>Introdução</h5>  
+    <h2>A diversidade biológica não é distribuída aleatoriamente no espaço</h2> <br>
+    <h3 class="fragment">Mas por que espécies convergem nas suas distribuições?</h3><br>
+    <div class="fragment"><p > <a>escalas ecológicas </a> </p>
+        <li > <p> <a>interações ecológicas </a></p></li>
+        <div style="position:absolute; left:-80px; top:380px;">
+        <img width="300px" data-src="diversidade/Pipra_filicauda_Diogo_lagroteria.jpg">
+        <img  width="400px" data-src="Mapas/distrib_maps/ARCMAP/Pipras.jpg">
+        <img width="290px" data-src="diversidade/Pipra-fasciicauda.jpg">
+    </div></div>
+</section>
+<section id="intro1b"  data-background="">
+    <h5>Introdução</h5>
+    <h2>A diversidade biológica não é distribuída aleatoriamente no espaço</h2>
+    <br>
+    <h3 >Mas por que espécies convergem nas suas distribuições?</h3><br>
+    <div><p > <a>escalas ecológicas </a> </p>
+        <li > <p> <a>filtros ambientais </a></p></li>
+        <div style="position:absolute; left:-100px; right:-50px; top:320px;">
+            <img width="340px" data-src="diversidade/campina.jpg">
+            <img  width="350px" data-src="diversidade/floresta-super-árvore-Casta.jpg">
+            <img width="350px" data-src="diversidade/igapo_anavilhanas1.jpg">
+        </div>
+    </div>
+    </section>
+<section id="intro1c"  data-background="">
+    <h5>Introdução</h5>
+    <h2>A diversidade biológica não é distribuída aleatoriamente no espaço</h2> <br>
+    <h3 >Mas por que espécies convergem nas suas distribuições?</h3><br>
+    <div ><p > <a>escalas históricas </a> </p>
+        <li > <p> <a>vicariância </a></p></li>
+        <div style="position:absolute; left:-50px; top:320px;">
+            <img width="350px" data-src="figs_papers/vicariance.png"> 
+        </div>
+        <div class = "fragment">
+        <li style = "position:absolute; left:400px; top:270px"> <p> <a>dispersão à longa distância </a></p></li>
+            <img style="position:absolute; left:400px; top:320px;" width="380px" data-src="figs_papers/dispersal.png">
+        </div>
+    </div>
+</section>
+-->
+<!--
+<section id= intro2>
+    <h5>Introdução</h5>
+    <h2>Congruência espacial é um dos conceitos fundamentais da biogeografia comparativa</h2>
+    <div style = "position:absolute; left: -50px; top:250px" class="fragment">
+        <li><a>Áreas de Endemismo</a></li>
+    <img width = "450px" src="figs_papers/AE_em_Silva2019.png">
+    </div>
+    <div  class="fragment">
+        <li style = "position:absolute; left: 550px; top:200px;"><a>Ecoregiões</a></li>
+    <img style = "position:absolute; left: 500px; top:250px;" width = "500px" src="figs_papers/bioregions.png">
+    </div>
+</section> -->
+   
+<section id= "abordagens">
+    <h5>Introdução</h5>
+   <h2 style = "font-size: 40px">Abordagens para analisar congruência espacial</h2> <br>
+    <div class="fragment">
+        <p><a>Análise de regionalização</a></p>
+        <p>Áreas de Endemismo, Ecoregiões</p>
+            <img style = "position: absolute; right: -50px; top:130px" width = "450px" src="figs_papers/AE_em_Silva2019.png">
+    </div><br>
+    <div class="fragment">
+    <p ><a>Análise corológica</a></p>
+        <p><em>Chorotypes</em>, Elementos Bióticos</p>
+        <img style = "position: absolute; left: -50px; top: 370px;" width = "500px" 
+             src="figs_papers/Olivero2011.png">
+        </div>
+    <ref > Fattorini (2015, 2016), Hausdorf 2002; Olivero etal 2011; Figuras: Silva etal 2019; Olivero etal 2011</ref>
+<!--<aside class="notes">REG classificação do espaço pela composição biótica; unidades discretas e excludentes
+        otimização ou preservação de recursos; reconhecimento de "relações filéticas" entre áreas
+        CORO  reconhecimento de grupos compartilhando relações espaciais; unidades contínuas e independentes
+        identificação de fatores e agentes responsáveis por distribuições
+    </aside>-->
+</section>
+   
+<!--<section id='intro4a'>
+    <h5>Introdução</h5>
+<h2><a> Antes de entender os processos que deram origem à convergência espacial, padrões precisam ser descritos objetivamente</a></h2>
+    <div class="fragment"><p><a>Métodos não quantitativos</a></p>
+        <p>comparações visuais de mapas</p>
+        <img style="position:absolute;left:0px" width =450px src = "Mapas/Haffer_78_Non_Guianan.jpg">
+        <img style="position:absolute; right:0px" width =400px src = "Mapas/cracra1.jpg">
+    </div> <br>
+</section>-->
+
+<section id='metodos'>
+    <h5>Introdução</h5>
+    <h2><a>Métodos quantitativos adaptados de outras disciplinas</a></h2><br>
+        <p class = "fragment">parcimônia filogenética</p><br>
+        <p class = "fragment">fenética - "clustering"</p><br>
+        <p class = "fragment">análise de "endemicidade"</p><br>
+        <p class = "fragment">"fuzzy clustering"</p><br>
+        <p class = "fragment">"random walks" em redes neurais</p><br>
+    <div class="fragment" style="position: absolute; top:200px;left:500px; max-width: 400px">
+    <p>Não há método que utilize <a> Congruência Espacial </a> como critério e parâmetro explícito</p>
+    </div>
+    <ref>Morone 2014; Kreft & Jetz 2010; Szumik etal 2002; Olivero etal 2011; Vilhena & Antonelli 2015;</ref>
+</section>
+    
+<!--
+<section id='intro5'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <div class="fragment">
+    <p > Informação concentrada em grids</p>
+    <div >
+    <img style="position: absolute; left: 0px" width=350 src = "figs_papers/Morrone2014.png">
+    <img style="position: absolute; right: 0px; top: 80px" width = 450px 
+         src = "figs_papers/Kreft&Jetz2010.png"> </div></div>
+</section>
+
+<section id='intro6'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <div  class = "fragment">
+    <p> Perda de informação e limitação em reconhecer unidades sobrepostas espacialmente</p>
+        <img width = 900px src = "figs_papers/Holt2013.jpg">
+    </div>
+</section>
+<section id='intro6b'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <p> Perda de informação e limitação em reconhecer unidades sobrepostas espacialmente</p>
+    <div class= "fragment">
+        <p >"Endemicity Analysis" é uma resposta</p>
+        <img width = 550px src = "figs_papers/Bertelli2017.jpg">
+    </div>
+</section>
+<section id='intro6c'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <p> Mas existe distorção em escalas espaciais e limitação de reconhecimento de gradientes de distribuição ("area-based approach")</p>
+    <p> e critérios para aplicação de 'congruência' são muito complexos</p>
+        <img width = 550px src = "figs_papers/Aagesen2017.jpg">
+</section>
+<section id='intro6d'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <p> "Fuzzy analysis" é uma das poucas abordagens puramente corológicas, mas é baseada em cluster e métricas são pouco intuitivas</p>
+    <img width = 750px src = "figs_papers/Olivero2011.png">
+</section>
+<section id='intro6e'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <div  class = "fragment">
+        <p >"Random Walks in Networks - Infomap Bioregions"</p>
+        <img width = 700px src = "figs_papers/Vilhena&Antonelli2015.png">
+        </div>
+</section>
+    
+-->
+<!--<section id='intro7'>
+    <h5>Introdução</h5>
+    <h2><a> Existem limitações conceituais e metodológicas </a></h2>
+    <br><br>
+    <ul>
+    <li class="fragment"> Não há método que utilize <a> Congruência Espacial </a> como critério e parâmetro explícito</li>
+    <br>
+    <li class="fragment"> Métricas de avaliação e comparação entre unidades biogeográficas e táxons não são intuitivas e possuem interpretação biológica limitada</li>
+    <br>
+    <li class="fragment"> Nenhum método combina a avaliação individualizada de espécies 'informativas biogeograficamente' e o reconhecimento de gradientes complexos </li>
+    </ul>    
+<aside class="notes"> ... </aside>
+</section> -->
+<!--------------------CAPÍTULO 1----------------->
+<section id="cap1.a" data-background="diversidade/igapo_anavilhanas1.jpg">
+    <br><br>
+    <h1 style = "font-size:50px; background: rgba(255,255,255,0.4)">CAPÍTULO 1</h1>
+    <br>
+    <div class="fragment">
+    <img style="position:absolute; top:200px; left:100px" src = "figs_papers/PLOS.jpg" width="400px">
+    <br><br><br><br><br><br><br>
+    <ref >https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245818#ack</ref>
+    </div>
+</section>
+<section id="como_Cs">
+    <h5>SCAN</h5>
+    <h2>O que determina Congruência Espacial (Cs)?</h2>
+    <img class='fragment' style = "position:absolute; left:200px; top:150px; " width ="500px" src="figs_papers/Cs_1.jpg">
+    <img class='fragment' style = "position:absolute; left:200px; top:150px; " width ="500px" src="figs_papers/Cs_2.jpg">
+    <img class='fragment' style = "position:absolute; left:200px; top:150px; " width ="500px" src="figs_papers/Cs_3.jpg">
+</section>
+<section id="quanto_Cs">
+    <h5>SCAN</h5>
+    <h2>Um Índice para calcular Cs</h2>
+    <div class='fragment'>
+    <img style = "position:absolute; top:150px; left:-80px" width ="1000px" src="figs_papers/Cs_eq.jpg">
+        <br><br>
+    <ref>Hargrove WW, Hoffman FM, Hessburg PF. 2006 "Mapcurves"</ref>
+    </div>   
+</section>    
+<!--<section id="como_Cs_replay">
+    <h5>SCAN</h5>
+    <h2>Índice de Congruência Espacial - Cs</h2>
+    <img width = 600px src = "figs_papers/Cs_3.jpg">
+</section> -->
+<section id="R1R2R3">
+    <h5>SCAN</h5>
+    <h2>Limiar de Congruência e Relação espacial Direta x Indireta </h2><br>
+    <img style = "position:absolute; top:200px; left:50px" width = 800px src = "figs_papers/R1R2R3.jpg">
+</section>
+<section id="R1R2R3_Cs">
+    <h5>SCAN</h5>
+    <p>Limiar de Congruência <em>Congruence Threshold</em></p>
+    <img style = "position:absolute; top:100px; left:50px" width = 600px src = "figs_papers/R1R2R3_Cs.jpg">
+</section>
+<section id="R1R2R3_Ct_ALTO">
+    <h5>SCAN</h5>
+    <p>Relação Espacial Direta x Indireta </p>
+    <img style = "position:absolute; top:100px; left:50px" width = 600px src = "figs_papers/R1R2R3_Ct_ALTO1.jpg">
+</section>
+<section id="R1R2R3_Ct_ALTO1">
+    <h5>SCAN</h5>
+        <p>Relação Espacial Direta x Indireta </p>
+    <img style = "position:absolute; top:100px; left:50px" width = 600px src = "figs_papers/R1R2R3_Ct_ALTO.jpg">
+</section>
+<section id="R1R2R3_Ct_BAIXO">
+    <h5>SCAN</h5>
+    <p>Relação Espacial Direta x Indireta </p>
+    <img style = "position:absolute; top:100px; left:50px" width = 600px src = "figs_papers/R1R2R3_Ct_BAIXO.jpg">
+</section>
+
+<section id="Criterio_overlap">
+    <h5>SCAN</h5>
+    <h2>Critério de sobreposição</h2><br>
+    <img style = "position:absolute; top:100px; left:90px" width = 600px src = "figs_papers/R1R2R3R4.jpg">
+    <img class="fragment" style = "position:absolute; top:350px; left:90px" width = 600px src = "figs_papers/R1R2R3R4b.jpg">
+</section>    
+<section id="teoria_gradientes">
+    <h5>SCAN</h5>
+    <h2>Gradientes</h2>
+    <br>
+    <p style="max-width:350px"> possibilidades teóricas de detecção de gradientes extendidos</p>
+    <img style = "position:absolute; top:100px; right: 100px" width = "400px" src = "figs_papers/fig1C.jpg">
+</section> 
+
+<section id="exemplo_Inambari">
+    <h5>SCAN</h5>
+        <h2 style = "font-size: 40px">Vamos rodar o algoritmo SCAN! Prontos?</h2>
+        <img class="fragment" style = "position: absolute;top: 60px;left:40px" width = "800px" src = "figs_papers/Psophia_Inambari.jpg">
+</section>  
+<section id="exemplo_Inambari_1">
+    <h5>SCAN</h5>
+        <p> Critério de grupos fechados - <em>"Partial Chorotypes"</em></p><br>
+        <img style = "position: absolute;top: 60px;left:100px" width = "750px"  src = "figs_papers/Psophia_Inambari_79.jpg">
+        <img class="fragment" style = "position: absolute;top: 60px;left:100px" width = "750px"  src = "figs_papers/Psophia_Inambari_78.jpg">
+        <img class="fragment" style = "position: absolute;top: 60px;left:100px" width = "750px"  src = "figs_papers/Psophia_Inambari_75.jpg">
+        <img class="fragment" style = "position: absolute;top: 60px;left:100px" width = "750px"  src = "figs_papers/Psophia_Inambari_71.jpg">
+        <img class="fragment" style = "position: absolute;top: 60px;left:100px" width = "750px"  src = "figs_papers/Psophia_Inambari_70.jpg">
+</section>  
+
+<section id = "gradiente1">
+        <h5>SCAN</h5>
+            <h2>Simulação de Gradiente</h2>
+            <img style = "position: absolute; top:150px; left:-50px" width = "1000px" src = "figs_papers/Kreft_Jetz_2013.jpg">
+    <ref>Kreft & Jetz 2013</ref>
+</section>
+<section id = "gradiente2">
+        <h5>SCAN</h5>
+            <h2>Simulação de Gradiente</h2>
+            <img width = "900" src = "figs_papers/Vilhena&Antonelli_gradient.jpg">
+    <ref>Vilhena & Antonelli 2015</ref>
+</section>
+<section id = "gradiente3">
+        <h5>SCAN</h5>
+        <h2>Simulação de Gradiente</h2>
+            <img width = "400px" src = "Figs_cap1/Fig2.png">
+    </section>
+<section id = "gradiente_result">
+        
+        <h2>Gradiente como é reconhecido por SCAN</h2>
+            <img style = "position: absolute; top: 150px; right:-100px" width = "1100" src = "Figs_cap1/Fig3.png">
+        <p>reconhece espécies informativas</p>
+        <p>reconhece grupos e detalhes dos</p>
+    </section>
+<section id = "Icterus_nigroogularis">
+    <h5>SCAN</h5>
+        <img style = "position: absolute; top:0px; left:80px" width = "800px" src = "figs_cap1/Fig4_com_passarinhos.png">
+</section>
+<section id = "Gymno_leucaspis">
+    <h5>SCAN</h5>
+        <img style = "position: absolute; top:50px; left:0px" width = "900px" src = "figs_cap2/S6_Fig_Gymnopithys_leucaspis_tresholds_RAW.png">
+    </section>
+
+<!--  CAP 2 -->    
+    
+<section data-background = "diversidade/Mamirauá_DSC_7231.jpg" id = "CAPITULO_2">
+    <br><br>
+    <h1 style = "font-size:50px; background: rgba(255,255,255,0.4)">CAPÍTULO 2</h1>
+</section>
+    
+<section data-background = "" id="Area_estudo">
+    <h5>Amazônia</h5>
+    <img style = "position: absolute;top:-70px; left: -45px; width: 1100px"
+         src = "figs_papers/Amaz_lato_sensu_politcs.png">
+</section>   
+    
+<section id= "resultados">
+    <h5>Amazônia</h5>
+    <h2>Principais resultados</h2>
+    <br><ul>
+    <li class="fragment">558 de 1095 espécies de Aves derem origem a <em>Chorotypes</em>, congregando 593 espécies</li>
+    <br>
+    <li class="fragment">após filtro, 425 padrões agruparam 507 espécies, nas regiões das terras baixas da Amazônia, Pré-Andes e Pantepui </li>
+    <br>
+    <li class ="fragment"> 58 padrões gerais foram identificados após sinonimização</li><br>
+    <li class="fragment">a diversidade de padrões</li>
+    <br>
+    <li class="fragment">variação regional</li>
+    </ul>
+    
+</section>
+
+<!-- Exemplos de Padrões com gradientes-->    
+
+<section id = "Capito_niger">
+<h5>Amazônia</h5>
+    <img style = "position: absolute; top: 0px; left:0px" width = 780px src = "figs_papers/Capito_niger.jpg">
+</section>
+<section id = "Psophia_Pteroglossus">
+    <h5>Amazônia</h5>
+    <img style = "position: absolute; top: 0px; left:0px" width = 900px src = "figs_papers/Psophia_Pteroglossus.jpg">
+</section>    
+<section id = "Stigmatura_napensis">
+    <h5>Amazônia</h5>
+        <img style = "position: absolute; top:0px; left:100px" width = "670px" src = "figs_papers/Stigmatura_napensis.jpg">
+</section>
+<section id = "Tepuis">
+    <h5 >Amazônia</h5>
+    <img style = "position: absolute; top: 0px; left:0px" width = 900px src = "figs_papers/Heliodoxa_xanthogonys.jpg">
+</section>
+    
+<!--  Diversidade REgional -->
+
+<section data-background="diversidade/igapo_samauma_trombetas.jpg" id="igapo">
+    <h2 style="background-color: rgba(0,0,0,0.51)">Diversidade Regional</h2>
+</section>
+<section>
+    <section id= "Guiana_stack">
+        <h5 >Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_all.jpg">
+    </section>
+    <section id= "Guiana_1">
+        <h5 >Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_1.jpg">
+    </section>
+    <section id= "Guiana_2">
+        <h5 >Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_2.jpg">
+    </section>
+    <section id = "gui_3" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_3.jpg">
+    </section>
+    <section id = "gui_4" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_4.jpg">
+    </section>
+    <section id = "gui_5" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_5.jpg">
+    </section>
+    <section id = "gui_6" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_6.jpg">
+    </section>
+    <section id = "gui_7" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_7.jpg">
+    </section>
+    <section id = "gui_8" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_8.jpg">
+    </section>
+    <section id = "gui_9" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_9.jpg">
+    </section>
+    <section id = "gui_clean" data-background="">
+        <h5> Guiana</h5>
+        <img style = "position: absolute; left:-100px" width = "1200px" src = "Mapas/Guiana_chorotypes_all_clean.jpg">
+    </section>
+    
+</section>
+
+<section id= "Oeste - Noroeste">
+    <h5 >Amazônia</h5>
+    <h2> Oeste - Noroeste</h2>
+    <img src = "figs_papers/NW.jpg" width = "700px">
+</section>
+<section id= "Sudoeste">
+    <h5 >Amazônia</h5>
+    <h2> Sudoeste</h2>
+    <img src = "figs_papers/SW.jpg" width = "700px">
+</section>
+<section id= "Sudeste">
+    <h5 >Amazônia</h5>
+    <h2> Sudeste</h2>
+    <img src = "figs_papers/SE.jpg" width = "700px">
+</section>
+
+    <!-- Padrões Alternativos -->
+<section id= "Lineares">
+    <h5 >Amazônia</h5>
+    <h2> Padrões lineares</h2>
+    <img style = " position: absolute; top:100px; left: 0px" src = "figs_papers/Lineares.jpg" width = "900px">
+</section>
+<section id= "Meta_patterns">
+    <h5 >Amazônia</h5>
+    <h2> Meta-padrões?</h2>
+    <img style = " position: absolute; top:100px; left: 0px" src = "figs_papers/Meta_patterns.jpg" width = "900px">
+</section>
+
+
+<section id= "Amazonha">
+    <h5 >Amazônia</h5>
+    <h2> Uma paisagem biogeográfica complexa</h2>
+    <img style = " position: absolute; top:100px; left: 0px" src = "Figs_cap2/biotic_elements_overview_1.png" width = "900px">
+</section>
+<section data-background="diversidade/campina_filter.jpg" id="campina">
+    <h5 style="color: white; font-size: 22px; background-color: black">Considerações Finais</h5>
+</section>
+<section id="SCAN_overview">
+    <h5>Considerações finais</h5>
+    <h2><em>Spatial Congruence Analysis</em>: SCAN - <e>Overview</e></h2>
+    <br><ul style="font-size:26px; align: left">
+    <li class="fragment">abordagem corológica - identifica <em>Chorotypes</em></li><br>
+    <li class = "fragment">quantifica congruência espacial explicitamente, de forma contínua</li><br>
+    <li class="fragment">identifica espécies biogeograficamente informativas</li><br>
+    <li class="fragment">reconhece unidades "naturais" compostas por <em>taxa</em> com base em critérios diretamente relacionados com conceitos biogeográficos </li><br>
+    <li class="fragment">reconhece padrões independentes sobrepostos</li><br>
+    <li class="fragment">descreve gradientes de distribuição em detalhes</li><br>
+    <li class="fragment">gera métricas biologicamente intuitivas</li><br>
+    <li class="fragment">dá ênfase à análise integrada entre padrões, espécies e contexto biogeográfico</li>
+    </ul>
+</section>
+<section id = "Conclusoes">
+    <h5>Considerações finais</h5>
+    <h2>Biogeografia Amazônica</h2>
+    <br><ul style="font-size:26px; align: left">
+        <li class = "fragment">existem padrões de distribuição nas mais variadas configurações</li>
+    <br>
+        <li class="fragment">padrões de distribuição são encontrados para grupos respondendo a pressões ecológicas distintas</li>
+    <br>
+        <li class = "fragment">apesar da alta diversidade existem assinaturas regionais</li>
+    <br>
+        <li class="fragment">Chorotypes de alta complexidade: grupos de espécies bem delimitados por barreiras (e.g., rios) em altas congruências e</li>
+    <br>
+    <li class="fragment">gradientes de distribuição através de gradientes ambientais e possíveis rotas de contato e dispersão</li>
+    </ul>
+</section>
+    
+    
+    
+    
+<!--
+    
+    <section id="cap1.g">
+    <h5>SCAN</h5>
+    <br>
+    <p>"Elemento Biótico" de Hausdorf 2002</p><br>
+    <p>Aplica critério ao longo de diversos Ct</p>
+</section>    
+-->
+<!--<section id="cap1.h">
+    <h5>SCAN</h5>
+    <p>Conjunto de todo os "partial chorotypes" -> "Chorotype"</p><br>
+    <p>Sinônimos, aninhados e independentes</p>
+</section>-->
+    
+<!--    -->
+    
+    
+<section id="cap1.i">
+     <h5>SCAN</h5>
+     <img style = "position: absolute;left:100px; top: -50px" width = "700px" src = "figs_papers/S1.jpg">
+</section>
+<section id="cap1_fig1"  data-background="">
+        <h3> Capítulo1</h3>
+        <img style="position:absolute; top:50px; right:0px" height="650px"   
+        src="Figs_cap1/Fig1.png" >
+        <br> <p> Figura 01 </p>
+    <aside class="notes"> GRANDES ESCALAS;EVENTOS RAROS e IMPORTANTES</aside>
+</section>
+
+<section id="cap1_fig3"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:0px; top:150px" width="1100px"   
+            src="Figs_cap1/Fig3.png" >
+            <br>   
+            <p> Figura 03 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 3</aside>
+</section>
+    
+
+<section id="cap1_fig4"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:-60px; top:0px"
+                 height="660px"    src="Figs_cap1/Fig4.png" >
+            <br>   
+            <p> Figura 04 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 4</aside>
+</section>
+
+
+<section id="cap1_fig5"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:-70px; top:0px"
+                 height="700px"    src="Figs_cap1/Fig5.png" >
+            <br>   
+            <p> Figura 05 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 5</aside>
+</section>
+
+
+<section id="cap1_S1fig"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:100px; top:0px"
+                 height="750px"    src="Figs_cap1/S1Fig.png" >
+            <br>   
+            <p> Figura S1 </p>
+                                
+     <aside class="notes"> Cap 1 S1 Fig</aside>
+</section>    
+<section id="cap1_S2fig"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:100px; top:- 50px"
+                 height="720px"    src="Figs_cap1/S2Fig.png" >
+            <br>   
+            <p> Figura S2 </p>
+    <br>  <p style = 'position:absolute; right: 700px'> esta figura está uma bosta mas assim mesmo eu vou seguir </p> 
+                                
+     <aside class="notes"> Cap 1 S2 Fig</aside>
+</section>    
+<section id="cap1_S3fig"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:0px; top:100px"
+                 height="600px"    src="Figs_cap1/S3Fig.png" >
+            <br>   
+            <p> Figura S3 </p>
+                                
+     <aside class="notes"> Cap 1 S3 Fig</aside>
+</section>    
+
+<!-------------------- CAPÍTULO 2  --------------->
+<!--
+<section id="cap2_Fig1"  data-background="">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:100px; top:0px"
+                 height="700px"    src="Figs_cap2/Fig1_complexos_Capito_Psophia_Stigmatura_Pteroglossus.png" >
+            <br>   
+            <p> Figura 1 </p>
+                                
+     <aside class="notes"> Cap 2 Fig 1</aside>
+</section>    
+-->
+    
+
+<section id="cap2_Fig2"  data-background="">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:0px; top:100px"
+                 width="1000px"    src="Figs_cap2/Fig2_Amazonia.png" >
+            <br>   
+            <p> Figura 2 </p>
+                                
+     <aside class="notes"> Cap 2 Fig 2</aside>
+</section> 
+<section id="cap2_Fig3"  data-background="">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:-50px; top:0px" width="800px"  src="Figs_cap2/Fig3_NE_W_SW_SE_Amazonia.png" >
+            <br>   
+            <p> Figura 3 </p>
+                                
+     <aside class="notes"> Cap 2 Fig 3</aside>
+</section> 
+<section id="cap2_Fig4">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:100px" height=700  src="Figs_cap2/Fig4_Linear_W-Central_Amazonia.png" >
+            <br>  <p> Figura 4 </p>
+<aside class="notes"> Cap 2 Fig 4</aside>
+</section>     
+<section id="cap2_S1Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top:100px; right:-50px" Width=1100  src="Figs_cap2/S1_Fig_AM_GENERAL_PATTERNS.png" >
+            <br>  <p> Figura S1 </p>
+<aside class="notes"> Cap 2 S1Fig</aside>
+</section>
+<section id="cap2_S2Fig">
+            <h3 > Capítulo2</h3>
+            <img  style="position:absolute; right:0px" height=700  src="Figs_cap2/S2_Fig_GUIANA.png" >
+            <br>  <p style="position:absolute; right:900px"> Figura S2 aquela tentativa de fazer com que o texto fique comportado </p>
+<aside class="notes"> Cap 2 S2Fig</aside>
+</section>
+<section id="cap2_S3FigA">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top: 100px; right:0px" width = 900  src="Figs_cap2/S3_Fig_AM_W_SW_compact1.png" >
+            <br>  <p> Figura S3 </p>
+<aside class="notes"> Cap 2 S3Fig</aside>
+</section>
+<section id="cap2_S3FigB">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top: 100px; right:0px" width = 900  src="Figs_cap2/S3_Fig_AM_W_SW_compact2.png" >
+            <br>  <p> Figura S3 </p>
+<aside class="notes"> Cap 2 S3Fig</aside>
+</section>
+<section id="cap2_S4Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:0px" height=700  src="Figs_cap2/S4_Fig_AM_S_SE_chorotypes1.png" >
+            <br>  <p> Figura S4 </p>
+<aside class="notes"> Cap 2 S4Fig</aside>
+</section>
+<section id="cap2_S5Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:0px" height=700  src="Figs_cap2/S5_Fig_Alternative_Patterns.png" >
+            <br>  <p> Figura S5Fig </p>
+<aside class="notes"> Cap 2 S5Fig</aside>
+</section>
+<section id="cap2_S6Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top:100px; right:0px" height=600  src="Figs_cap2/S6_Fig_Gymnopithys_leucaspis_tresholds_RAW.png" >
+            <br>  <p> Figura S6 </p>
+<aside class="notes"> Cap 2 S6Fig</aside>
+</section> 
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+ 
+			</div>
+
+		</div>
+
+		<script src="lib/js/head.min.js"></script>
+		<script src="js/reveal.js"></script>
+
+<script>    Reveal.initialize({ //<<!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!MIRA!!!
+
+			// Full list of configuration options available at:
+			// https://github.com/hakimel/reveal.js#configuration
+
+				
+           slideNumber: 'c/t', //<!-- aqui está o segredo do marcador de páginas --> 
+                controls: true,
+				progress: true,
+				history: true,
+				center: false,// centralização do conteúdo na tela?
+                viewDistance: 5,// n de slides no painel - acho que n de slides carregando src
+
+				transition: 'fade', // none/fade/slide/convex/concave/zoom
+
+				// Optional reveal.js plugins
+				dependencies: [
+					{ src: 'lib/js/classList.js', condition: function() { return !document.body.classList; } },
+					{ src: 'plugin/markdown/marked.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
+					{ src: 'plugin/markdown/markdown.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
+					{ src: 'plugin/highlight/highlight.js', async: true, callback: function() { hljs.initHighlightingOnLoad(); } },
+					{ src: 'plugin/zoom-js/zoom.js', async: true },
+					{ src: 'plugin/notes/notes.js', async: true }
+				]
+			});
+
+		</script>
+
+	</body>
+</html>

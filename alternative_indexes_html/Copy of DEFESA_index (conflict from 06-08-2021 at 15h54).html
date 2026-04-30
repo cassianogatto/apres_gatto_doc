@@ -1,0 +1,1087 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+
+		<title>Gatto presentation</title>
+
+		<meta name="description" content="Doc qualification">
+		<meta name="author" content="Caspius">
+
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+
+		<link rel="stylesheet" href="css/reveal_alt.css">
+		<link rel="stylesheet" href="css/theme/Gatto.css" id="theme">
+
+		<!-- Code syntax highlighting --><!-- QUE PORRA É ESSA AQUI?!?  -->
+		<link rel="stylesheet" href="lib/css/zenburn.css">
+
+		<!-- Printing and PDF exports -->
+		<script>
+			var link = document.createElement( 'link' );
+			link.rel = 'stylesheet';
+			link.type = 'text/css';
+			link.href = window.location.search.match( /print-pdf/gi ) ? 'css/print/pdf.css' : 'css/print/paper.css';
+			document.getElementsByTagName( 'head' )[0].appendChild( link );
+            
+		</script>
+
+		<!--[if lt IE 9]>
+		<script src="lib/js/html5shiv.js"></script>
+		<![endif]-->
+	</head>
+
+	<body>
+        
+<!-- MUITO IMPORTANTE É RETIRAR A CENTRALIZAÇÃO VERTICAL - COM O COMANDO ABAIXO center:false... ajustei lá embaixo também-->   
+        
+<script>Reveal.configure({ viewDistance: 5, center: false })</script>
+
+<div class="reveal">
+
+<div class="slides">              
+<!--##########################################################-->
+<!------------------CAPÍTULO 1 1----------------------->           
+<section data-background="diversidade/subbosque-floresta-DSC_0433.jpg",          id="start">
+
+</section>
+<!--##########################################################-->
+<!-------------------------------------------------
+-------------------CAPÍTULO 1 ----------------------->   
+<section data-background="diversidade/capa_title.jpg",id="start2">    
+    <a style= "position: absolute; top:300px">  </a>
+</section>
+<!--------------------CAPÍTULO 1----------------->
+<section data-background="diversidade/capa_title.jpg",   id="title">
+<br> <br>
+        <h1 style="background-color:rgba(157, 203, 156, 0.59); font-size:55px"> <em>Padrões de distribuições compartilhadas entre Aves amazônicas: inferências biogeográficas baseadas em congruência espacial</em></h1>
+    <br><br>
+                <h2 style="text-align: center; background-color:rgba(157, 203, 156, 0.59); font-size:30px"> Cassiano A.F.R. Gatto - Mario Cohn-Haft (orientador)</h2>
+            <!--<h2 style="background-color:#fff;font-size:23px"> Mario Cohn-Haft (orientador)</h2> -->
+</section>
+
+<!-------------------- INTRO  ----------------->
+<section id="intro1a"  data-background="">
+    <h5>Introdução</h5>  
+    <h2>A diversidade biológica não é distribuída aleatoriamente no espaço</h2> <br>
+    <h3 class="fragment">Mas por que espécies convergem nas suas distribuições?</h3><br>
+    <div class="fragment"><p > <a>escalas ecológicas </a> </p>
+        <li > <p> <a>interações ecológicas </a></p></li>
+        <div style="position:absolute; left:-80px; top:380px;">
+        <img width="300px" data-src="diversidade/Pipra_filicauda_Diogo_lagroteria.jpg">
+        <img  width="400px" data-src="Mapas/distrib_maps/ARCMAP/Pipras.jpg">
+        <img width="290px" data-src="diversidade/Pipra-fasciicauda.jpg">
+    </div></div>
+</section>
+<section id="intro1b"  data-background="">
+    <h5>Introdução</h5>
+    <h2>A diversidade biológica não é distribuída aleatoriamente no espaço</h2>
+    <br>
+    <h3 >Mas por que espécies convergem nas suas distribuições?</h3><br>
+    <div><p > <a>escalas ecológicas </a> </p>
+        <li > <p> <a>filtros ambientais </a></p></li>
+        <div style="position:absolute; left:-100px; top:380px;">
+            <img width="300px" data-src="diversidade/campina.jpg">
+            <img  width="350px" data-src="diversidade/floresta-super-árvore-Casta.jpg">
+            <img width="350px" data-src="diversidade/igapo_anavilhanas1.jpg">
+        </div>
+    </div>
+    </section>
+<section id="intro1c"  data-background="">
+    <h5>Introdução</h5>
+    <h2>A diversidade biológica não é distribuída aleatoriamente no espaço</h2> <br>
+    <h3 >Mas por que espécies convergem nas suas distribuições?</h3><br>
+    <div ><p > <a>escalas históricas </a> </p>
+        <li > <p> <a>vicariância </a></p></li>
+        <div style="position:absolute; left:-50px; top:380px;">
+            <img width="300px" data-src="figs_papers/vicariance.png"> 
+        </div>
+        <div class = "fragment">
+        <li style = "position:absolute; left:400px; top:270px"> <p> <a>dispersão à longa distância </a></p></li>
+            <img style="position:absolute; left:400px; top:350px;" width="300px" data-src="figs_papers/dispersal.png">
+        </div>
+    </div>
+</section>
+    
+<section id= intro2>
+    <h5>Introdução</h5>
+    <h2>Congruência espacial é um dos conceitos fundamentais da biogeografia comparativa</h2>
+    <div style = "position:absolute; left: -50px; top:250px" class="fragment">
+        <li><a>Áreas de Endemismo</a></li>
+    <img width = "450px" src="figs_papers/AE_em_Silva2019.png">
+    </div>
+    <div  class="fragment">
+        <li style = "position:absolute; left: 550px; top:200px;"><a>Ecoregiões</a></li>
+    <img style = "position:absolute; left: 500px; top:250px;" width = "500px" src="figs_papers/bioregions.png">
+    </div>
+</section> 
+   
+<section id= intro3>
+    <h5>Introdução</h5>
+   <h2>Existem dois programas em biogeografia para analisar congruência espacial</h2> <br>
+    <div class="fragment"><p><a>Regionalização</a></p>
+        <p>classificação do espaço pela composição biótica; unidades discretas e excludentes</p>
+        <p style="font-size:25px"> otimização ou preservação de recursos; reconhecimento de "relações filéticas" entre áreas</p>
+    </div> <br>
+    <div class="fragment">
+    <p><a>Análise corológica</a></p>
+    <p> reconhecimento de grupos compartilhando relações espaciais; unidades contínuas e independentes</p>
+    <p style="font-size:25px">identificação de fatores e agentes responsáveis por distribuições</p>
+    </div>
+</section>
+   
+<section id='intro4a'>
+    <h5>Introdução</h5>
+<h2><a> Antes de entender os processos que deram origem à convergência espacial, padrões precisam ser descritos objetivamente</a></h2>
+    <div class="fragment"><p><a>Métodos não quantitativos</a></p>
+        <p>comparações visuais de mapas</p>
+        <img style="position:absolute;left:0px" width =450px src = "Mapas/Haffer_78_Non_Guianan.jpg">
+        <img style="position:absolute; right:0px" width =400px src = "Mapas/cracra1.jpg">
+    </div> <br>
+</section>
+
+<section id='intro4b'>
+    <h5>Introdução</h5>
+    <h2><a>Métodos quantitativos adaptados de outras disciplinas</a></h2><br>
+    <p class = "fragment">parcimônia filogenética</p><br>
+    <p class = "fragment">fenética - clustering</p><br>
+    <p class = "fragment">análise de "endemicidade"</p><br>
+    <p class = "fragment">"random walks" em redes neurais</p><br>
+</section>
+<section id='intro5'>
+    <h5>Introdução</h5>
+    <h2><a> Existem muitas limitações conceituais e metodológicas </a></h2><br>
+    <p class = "fragment"> Informação concentrada em grids</p><br>
+    <img class="fragment" width=400 src = "figs_papers/Morrone2014.png">
+    <img class = "fragment" width = 430px src = "figs_papers/Kreft&Jetz2010.png">
+</section>
+<section id='intro6'>
+    <h5>Introdução</h5>
+    <h2><a> Existem muitas limitações conceituais e metodológicas </a></h2><br>
+    <div  class = "fragment">
+    <p> Limitação em reconhecer unidades sobrepostas espacialmente</p><br>
+    <p >"Endemicity Analysis"</p>
+    <img width = 500px src = "figs_papers/Szumik2002.jpg"></div>
+</section>
+<!--
+    <p class = "fragment"> Limitação em reconhecer unidades sobrepostas espacialmente</p><br>
+    <p class = "fragment"> Limitação na capacidade de reconhecer gradientes de distribuição</p><br>
+    <p class = "fragment"> Distorção de resultados dependendo da escala espacial utilizada </p>
+-->
+
+<section id='intro5b'>
+    <h5>Introdução</h5>
+    <h2><a> Existem muitas limitações conceituais e metodológicas </a></h2><br>
+    <p class = "fragment"> Informação concentrada em grids</p><br>
+    <p class = "fragment"> Limitação em reconhecer unidades sobrepostas espacialmente</p><br>
+    <p class = "fragment"> Limitação na capacidade de reconhecer gradientes de distribuição</p><br>
+    <p class = "fragment"> Distorção de resultados dependendo da escala espacial utilizada </p>
+</section>
+    
+<section>
+    <h5>Introdução</h5>
+    <h2><a> Métodos foram propostos para corrigir algumas destas limitações </a></h2><br>
+
+    
+    
+    <p> limitação em reconhecer unidades biogeográficas suporpostas </p>
+    <p> limitação em reconhecer gradientes de distribuiçao de espécies </p>
+
+    
+   
+    
+    </section>
+<section id='intro4c'>
+    <h5>Introdução</h5>
+    <p><a>métodos quantitativos adaptados de outras disciplinas</a></p>
+    <p>fenética - "clustering"</p>
+    <img width = 550px src = "figs_papers/Kreft&Jetz2010.png">
+</section>
+<section id='intro4d'>
+    <h5>Introdução</h5>
+    <p><a>métodos quantitativos adaptados de outras disciplinas</a></p>
+    <p>"Endemicity Analysis"</p>
+    <br><br>
+    <img width = 850px src = "figs_papers/Szumik2002.jpg">
+</section>
+    <section id='intro4e'>
+    <h5>Introdução</h5>
+    <p><a>métodos quantitativos adaptados de outras disciplinas</a></p>
+    <p>"Infomap Bioregions"</p>
+    <img width = 500px src = "figs_papers/Vilhena&Antonelli2015.png">
+</section>
+    
+<section>
+    <div class="fragment"><p><a>Métodos não quantitativos</a></p>
+        <p>comparações visuais de mapas</p>
+        <img style="position:absolute;left:0px" width =450px src = "Mapas/Haffer_78_Non_Guianan.jpg">
+        <img style="position:absolute; right:0px" width =400px src = "Mapas/cracra1.jpg">
+    </div> <br>
+</section>
+    
+    
+    
+
+    
+    
+<!-------------------- CAPÍTULO 1  ----------------->
+<!--------------------CAPÍTULO 1----------------->
+<section id="cap1_fig1"  data-background="">
+        
+        <h3> Capítulo1</h3>
+        <img style="position:absolute; top:50px; right:0px" height="650px"   
+        src="Figs_cap1/Fig1.png" >
+        <br> <p> Figura 01 </p>
+    
+    <aside class="notes"> GRANDES ESCALAS;EVENTOS RAROS e IMPORTANTES</aside>
+</section>          
+    
+<!---------------------CAPÍTULO 1----------------->
+<section id="cap1_fig2"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; top:50px; right:200px; "
+    height="650px"   src="Figs_cap1/Fig2.png" >  <!-- border: 5px solid black;-->
+            <br>   
+            <p> Figura 02 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 2</aside>
+</section>    
+
+<!----------------------CAPÍTULO 1----------------->
+<section id="cap1_fig3"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:0px; top:150px" width="1100px"   
+            src="Figs_cap1/Fig3.png" >
+            <br>   
+            <p> Figura 03 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 3</aside>
+</section>
+    
+<!----------------------CAPÍTULO 1----------------->
+<section id="cap1_fig4"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:-60px; top:0px"
+                 height="660px"    src="Figs_cap1/Fig4.png" >
+            <br>   
+            <p> Figura 04 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 4</aside>
+</section>
+
+<!--------------------CAPÍTULO 1----------------->
+<section id="cap1_fig5"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:-70px; top:0px"
+                 height="700px"    src="Figs_cap1/Fig5.png" >
+            <br>   
+            <p> Figura 05 </p>
+                                
+     <aside class="notes"> Cap 1 Fig 5</aside>
+</section>
+
+<!-------------------CAPÍTULO 1----------------->
+<section id="cap1_S1fig"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:100px; top:0px"
+                 height="750px"    src="Figs_cap1/S1Fig.png" >
+            <br>   
+            <p> Figura S1 </p>
+                                
+     <aside class="notes"> Cap 1 S1 Fig</aside>
+</section>    
+<!--------------------CAPÍTULO 1----------------->
+<section id="cap1_S2fig"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:100px; top:- 50px"
+                 height="720px"    src="Figs_cap1/S2Fig.png" >
+            <br>   
+            <p> Figura S2 </p>
+    <br>  <p style = 'position:absolute; right: 700px'> esta figura está uma bosta mas assim mesmo eu vou seguir </p> 
+                                
+     <aside class="notes"> Cap 1 S2 Fig</aside>
+</section>    
+<!--------------------CAPÍTULO 1----------------->
+<section id="cap1_S3fig"  data-background="">
+            <h3> Capítulo1</h3>
+            <img  style="position:absolute; right:0px; top:100px"
+                 height="600px"    src="Figs_cap1/S3Fig.png" >
+            <br>   
+            <p> Figura S3 </p>
+                                
+     <aside class="notes"> Cap 1 S3 Fig</aside>
+</section>    
+
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_Fig1"  data-background="">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:100px; top:0px"
+                 height="700px"    src="Figs_cap2/Fig1_complexos_Capito_Psophia_Stigmatura_Pteroglossus.png" >
+            <br>   
+            <p> Figura 1 </p>
+                                
+     <aside class="notes"> Cap 2 Fig 1</aside>
+</section>    
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_Fig2"  data-background="">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:0px; top:100px"
+                 width="1000px"    src="Figs_cap2/Fig2_Amazonia.png" >
+            <br>   
+            <p> Figura 2 </p>
+                                
+     <aside class="notes"> Cap 2 Fig 2</aside>
+</section> 
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_Fig3"  data-background="">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:-50px; top:0px" width="800px"  src="Figs_cap2/Fig3_NE_W_SW_SE_Amazonia.png" >
+            <br>   
+            <p> Figura 3 </p>
+                                
+     <aside class="notes"> Cap 2 Fig 3</aside>
+</section> 
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_Fig4">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:100px" height=700  src="Figs_cap2/Fig4_Linear_W-Central_Amazonia.png" >
+            <br>  <p> Figura 4 </p>
+<aside class="notes"> Cap 2 Fig 4</aside>
+</section>     
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S1Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top:100px; right:-50px" Width=1100  src="Figs_cap2/S1_Fig_AM_GENERAL_PATTERNS.png" >
+            <br>  <p> Figura S1 </p>
+<aside class="notes"> Cap 2 S1Fig</aside>
+</section>
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S2Fig">
+            <h3 > Capítulo2</h3>
+            <img  style="position:absolute; right:0px" height=700  src="Figs_cap2/S2_Fig_GUIANA.png" >
+            <br>  <p style="position:absolute; right:900px"> Figura S2 aquela tentativa de fazer com que o texto fique comportado </p>
+<aside class="notes"> Cap 2 S2Fig</aside>
+</section>
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S3FigA">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top: 100px; right:0px" width = 900  src="Figs_cap2/S3_Fig_AM_W_SW_compact1.png" >
+            <br>  <p> Figura S3 </p>
+<aside class="notes"> Cap 2 S3Fig</aside>
+</section>
+    <!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S3FigB">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top: 100px; right:0px" width = 900  src="Figs_cap2/S3_Fig_AM_W_SW_compact2.png" >
+            <br>  <p> Figura S3 </p>
+<aside class="notes"> Cap 2 S3Fig</aside>
+</section>
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S4Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:0px" height=700  src="Figs_cap2/S4_Fig_AM_S_SE_chorotypes1.png" >
+            <br>  <p> Figura S4 </p>
+<aside class="notes"> Cap 2 S4Fig</aside>
+</section>
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S5Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; right:0px" height=700  src="Figs_cap2/S5_Fig_Alternative_Patterns.png" >
+            <br>  <p> Figura S5Fig </p>
+<aside class="notes"> Cap 2 S5Fig</aside>
+</section>
+<!-------------------- CAPÍTULO 2  ----------------->
+<section id="cap2_S6Fig">
+            <h3> Capítulo2</h3>
+            <img  style="position:absolute; top:100px; right:0px" height=600  src="Figs_cap2/S6_Fig_Gymnopithys_leucaspis_tresholds_RAW.png" >
+            <br>  <p> Figura S6 </p>
+<aside class="notes"> Cap 2 S6Fig</aside>
+</section> 
+<!-------------------- CAPÍTULO 2  ----------------->
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+      
+    
+    
+    
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 7PEQUENAS ESCALAS-------------------->
+<section id="intro4" data-background="Mapas/earth_1_salvini_albifrons.jpg">
+                    
+                    <h3 > INTRODUÇÃO</h3>
+                    <br><br><br>
+                    <p>Determinantes da Distribuição Geográfica</p>
+                    <p style="position:relative; top: 150px;" >Em menores escalas</p>
+            <div class="fragment">       
+                    <img style="position:absolute; right: 0px; top:500px; border:3px solid black;" src="diversidade/subbosque-floresta-DSC_0433.jpg" width="320">
+                <div> 
+                    <img style="position:absolute; right:0px; top:230px; border:3px solid black;" src="diversidade/varzea.jpg" width="180">
+                    <img style="position:absolute; right:0px; top:0px; border:3px solid black;" src="diversidade/varzea_amazonas.jpg" width="300">
+                </div>
+                    <p style="position:absolute; top:520px; left:0px">Fisiologia, Recursos e Interações Ecológicas</p>
+            </div>    
+    <aside class="notes"> PEQUENAS ESCALAS: EVENTOS COMUNS, CONSTANTES SOB PRESSÃO DE SELEÇÃO</aside> 
+</section> 
+    
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 8 MAPAS DE DISTRIBUIÇÃO--------------------->
+<section id="intro5" data-background="Mapas/earth_1_compartilhadas.jpg">
+    
+                    <h5 > Padrões de distribuição geográfica de Aves na Amazônia </h5><!--style="position:absolute; top:0px; left:0"-->
+                    <h3 > INTRODUÇÃO</h3><!--style="position:absolute; top:0px; left:0"-->
+    <br><br><br>
+    <p>Padrões de Distribuição</p>    
+                    <ul style="position: relative; left: 400px" >
+                            <li class="fragment" style="background-color:rgba(38, 136, 94, 0.15)"> <p>História Geológica</p></li>
+                            <li class="fragment" style="background-color:rgba(38, 136, 94, 0.15)"> <p>Taxonomia </p></li>
+                            <li class="fragment" style="background-color:rgba(38, 136, 94, 0.15)"><p> Ambientes, Recursos</p> </li>
+                            <li class="fragment" style="background-color:rgba(38, 136, 94, 0.15)"> <p> Interações Bióticas ... </p></li>
+                        </ul>
+                    <p class="fragment" style="position:absolute; top:500px; left:100px; font-size:35px; background-color:rgb(44, 44, 51)"><code>Se compartilhados ...</code></p>
+<aside class="notes">as quando táxons tem padrões de distribuição semelhantes, podem compartilhar mais do que apenas espaço geográfico, mas também eventos históricos relevantes e condições ecológicas similares. Assim, mapas de distribuição constituem-se em fontes primárias de informação sobre táxons, ambientes e interações envolvidas na sua delimitação.</aside>
+</section>             
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 7 WALLACE--------------------->        
+<section id="Wallace" data-background="Mapas/old_map.jpg">
+                        <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>                        
+    <img data-src="PicturesWeb/AR-WALLACE-in-1869.jpg" style="position:relative; top: 50px; left:400px" width="150"> 
+                            <blockquote style="position:absolute; top:500px; background-color: rgba(0,0,0,0.7 ); font-size:35px; text-shadow:2px 2px black">  <!--"During my residence in the Amazon district I took every opportunity of determining the limits of species,--> "[...] and I soon found that the Amazon, the Rio Negro and the Madeira formed the limits beyond which certain species never passed." Wallace, 1853</blockquote>
+<aside class="notes">COMUNIDADES DISTINTAS ENTRE MARGENS</aside>
+ </section>                
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 8 HAFFER--------------------->
+<section id="Haffer" data-background="Mapas/Centros_Endemismo_H1978.jpg">
+    <h3>INTRODUÇÃO</h3>
+                            <img data-src="img_papers/Juergen_Haffer.jpg" style="position:relative; top: 50px; left:400px" width="150"> 
+                           <br><br> <blockquote style="position:absolute; top: 550px; background-color: rgba(0,0,0, 0.8); font-size: 35px; text-shadow:2px 2px black;">  "Most species probably originated in forest refuges during dry climatic periods" Haffer, 1969</blockquote>
+ </section> 
+ <section id="Haffer1" data-background="Mapas/haffer_78_Napo.jpg">     <h3>INTRODUÇÃO</h3>
+                        <img data-src="img_papers/Juergen_Haffer.jpg" style="position:relative; top: 50px; left:400px" width="150"> 
+     <br><br> <p style="position:absolute; top: 550px; background-color: rgba(0,0,0, 0.80); font-size: 35px; text-shadow:2px 2px black;line-height:1.2em;"><em>  [...]"Rio Marañón-Solimões [...] This river acted as an effective barrier to dispersal for the majority of the species in this group [...]" Haffer, 1978</em></p>
+<aside class="notes">FOCO em CENTROS DE ORIGEM E DISPERSÃO</aside>
+</section>        
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 12 CRACRAFT--------------------->
+<section id="Cracraft" data-background="Mapas/cracra1.jpg">
+                    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+                            <img data-src="img_papers/Cracraft.jpg" style="position:relative; top: 50px; left:400px" width="150"> 
+    <br><br> <p style="position:absolute; top: 550px; background-color: rgba(0,0,0, 0.80); font-size: 35px; text-shadow:2px 2px black;line-height:1.2em;" ><em>  "[...] endemism of most birds provides the raw material for biogeographic studies [...] physiographic evolution of South America was as crucial in forming patterns of avian differentiation as were habitat changes [...] Cracraft, 1985"</em></p>
+<aside class="notes">TROCA o FOCO da INTERPRETAÇÃO -> táxons endêmicos e ISOLAMENTO POR BARREIRAS </aside>
+</section> 
+ <!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 11 AE ----------------->
+<section data-background="Mapas/AE_Porzecanski&Cracraft_cla.jpg", id="AE_SA1">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+<aside class="notes">táxons endemicos caracterizam as áreas / táxons compartilhados estabelecem relacionamento E.G ANÁLISES RELACIONAMENTO ENTRE ÁREAS - CADE</aside>
+</section>
+<section data-background="Mapas/M.hemimelaena_Fernandes2013.jpg", id="hemimelaena">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+<aside class="notes">AE são compostas</aside>
+</section>
+<section data-background="Mapas/distrib_maps/ARCMAP/Hypocnemis_cantator_cplx.jpg", id="cantator">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+    <br><br><br><p> <em>Hypocnemis cantator cplx.</em></p>
+<img data-src="diversidade/Hypocnemis_striata.jpg" width="250px" style="position:absolute; top:550px; right:0px">
+<aside class="notes">TERRA-FIRME / Rios como limites nas partes baixas / nas cabeceiras confusão</aside>
+</section> 
+<section data-background="Mapas/distrib_maps/ARCMAP/T.aethiops-cplx.jpg", id="aethi">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+    <br><br><br><p> <em>Thamnophilus aethiops cplx.</em></p>
+</section>  
+<section data-background="Mapas/distrib_maps/ARCMAP/Willisornis_cplx.jpg", id="willis">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+    <br><br><br><p> <em>Willisornis poecilinotus / vidua cplx.</em></p>
+    <img data-src="diversidade/Willisornis_femea_trombetas.jpg" width="250px" style="position:absolute; top:30px; right:0px">
+    <img data-src="diversidade/Willisornis_macho_trombetas.jpg" width="250px" style="position:absolute; top:550px; right:0px">
+</section>  
+<section data-background="Mapas/distrib_maps/ARCMAP/Myrmelastes_leuco_cplx.jpg", id="leucostig">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+    <br><br><br><p> <em>Myrmelastes leucostigma cplx.</em></p>
+    </section>
+<section data-background="Mapas/distrib_maps/ARCMAP/Thamnophilus_schistaceus_cplx.jpg", id="schista">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+    <img data-src="diversidade/Thamnophilus_schistaceus.jpg" width="250px" style="position:absolute; top:30px; right:0px">
+    <br><br><br><p> <em>Thamnophilus schistaceus cplx.</em></p>
+</section>  
+<section data-background="Mapas/distrib_maps/ARCMAP/Hypocnemis_hypoxantha.jpg", id="hypoxanthus">
+    <h3 style="color:rgba(0,0,0,1); text-shadow:0px 0px black; background-color:#fff"> INTRODUÇÃO</h3>
+    <br><br><br><p> <em>Hypocnemis hypoxanthus</em></p>
+<img data-src="diversidade/Hypocnemis_hypoxanthus.jpg" width="250px" style="position:absolute; top:550px; right:0px">
+<aside class="notes">Padrão disjunto de distribuição</aside>
+</section> 
+
+<!--/********************************************************************************/
+<!---------------CAPÍTULO 1 19 Aves alagadas !!!! --------->
+<section data-background="Mapas/distrib_maps/Dendroplex_kienerii.jpg", id="kienerii">
+                <h3> INTRODUÇÃO</h3>
+                <img style="position:absolute; left: 0px; top: 150px", width="170px", data-src="diversidade/D.kienerii_J.Tobias_ibc.lynxeds.com.jpg"><br><br><br><p><em>Dendroplex kienerii</em></p>
+                <img style="position:absolute; right: 00px; top: 500px", width="300px", data-src="diversidade/igapo_anavilhanas1.jpg">
+    </section>
+<section data-background="Mapas/distrib_maps/Thamnophilus_cryptoleucus.jpg", id="cryptoleucus">
+                <h3> INTRODUÇÃO</h3>
+                <img style="position:absolute; top:100px; right: 50px", width="300px", data-src="diversidade/T.cryptoleucus_Anselmo.jpg"><br><br><br><p><em>Thamnophilus cryptoleucus</em></p>
+                <img style="position:absolute; top:400px; right: 0px", width="350px", data-src="diversidade/varzea_amazonas.jpg"></section>
+<section data-background="Mapas/distrib_maps/Myrmotherula_klagesi.jpg", id="klagesi">
+                <h3> INTRODUÇÃO</h3>
+                <img style="position:absolute; top:50px; right: 100px", width="300px", data-src="diversidade/M.klagesi_Anselmo.jpg"><br><br><br><p><em>Myrmotherula klagesi</em></p>
+    <img style="position:absolute; top:450px; left: 0px", width="400px", data-src="diversidade/igapo_anavilhanas.jpg">
+    </section>
+  <!--/********************************************************************************/-->
+<!--------------------CAPÍTULO 1 17 Purus-Mad / Mamirauá Varzea Maps --------------------->
+<section data-background="Mapas/earth_AE_ECO.jpg", id="Eco_campi">
+                <h3> INTRODUÇÃO</h3>
+                <br><br><p>Ecoregiões - Olson <em>et al. </em>2001</p>
+    <!--PURUS-MADEIRA-->
+    
+    <div class="fragment">
+        <div class=squar style="position:absolute; top:350px; left:310px; border:5px solid black; background-color:transparent; width:270px; height:230px"></div>
+        <img style="position:absolute; top:400px; left: -100px", width="400px", data-src="Mapas/pur-mad-eco-Ximenes2008.jpg">
+        <img style="position:absolute; top:200px; right: -100px", width="400px", data-src="Mapas/pur-mad-mod-Ximenes2008.jpg">
+        </div> </section>   
+    <!--<div class="fragment"><div class=square style="position:absolute; top:330px; left:350px; border:5px solid black; background-color:transparent; width:100px"></div></div>-->
+<section data-background="diversidade/campina.jpg" id="campina">
+<!--<img style="position:absolute; top:450px; left: -100px", width="350px", data-src="Mapas/campina_BR319.jpg">
+<img style="position:absolute; top:450px; right: -100px", width="350px", data-src="diversidade/campina.jpg">
+<blockquote class="fragment current-visible" style="font-size:50px; color:black">?</blockquote>-->
+    <img class="fragment" style="position:absolute; top:450px; right: 50px; border: 3px solid black", width="350px", data-src="diversidade/Chordeiles_Tapajos_P1090408.jpg">
+    <!--<br><br><br><br><br><p class="fragment" style=" font-size:40px; text-align:center; background-color:rgba(0,0,0,0.8)">Heterogeneidade ambiental</p>-->
+</section>
+    
+<!--/********************************************************************************/
+<!---------------CAPÍTULO 1 diversidades --------->
+<section id=dist_div>
+    <h3> INTRODUÇÃO</h3>
+  <img class="fragment current-visible" style="position:absolute; top:50px; left:100px;border:4px solid black" data-src="Mapas/global_avian_richness.jpg" width="800px">
+  <div class="fragment">
+    <img style="position:absolute; top:250px; left:50px;border:4px solid black" data-src="Mapas/erro_O.salvini_Cymbilaimus.jpg" width="900px">
+      
+    <img style="position:absolute; top:70px; left:50px;border:4px solid black" data-src="diversidade/Gymnopithys.jpg" width="300px"><code style="position:absolute;top:70px; left:50px;">Oneilornis salvini</code>
+    <img style="position:absolute; top:0px; right:-30px;border:4px solid black" data-src="diversidade/T.cryptoleucus_Anselmo.jpg" width="300px">
+      <code style="position:absolute;top:2 0px; right:-30px; color:black"><b>Thamnophilus cryptoleucus</b></code>
+    <img style="position:absolute; top:80px; right:250px;border:4px solid black" data-src="diversidade/Willisornis_macho_trombetas.jpg" width="300px">
+      <code style="position:absolute;top:80px; right:250px;">Willisornis poecilinotus</code>
+  </div>
+    
+   <!-- <img style="position:absolute; top:380px; left:100px;border:4px solid black" data-src="Mapas/distrib_maps/riqueza.jpg" width="800px">-->
+   <aside class="notes">No caso da AMAZÔNIA, em função de especialização ecológica, talvez distribuiçõe mais restritas estejam respondendo mais fortemente às condicionantes ambientais do que macro-modelos</aside> <!-- ainda não sei exatamente onde quero chegar com isso quartis-->
+</section>
+
+    <!--%%%%%%%%% grids em escalas distintas -->
+    <!-- <section data-background="Mapas/central_LBA.jpg" id=scale>    <h3> INTRODUÇÃO</h3> </section>
+<section data-background="Mapas/divers3_inset_zoom1.jpg" id=scale>    <h3> INTRODUÇÃO</h3> </section>
+    <section data-background="Mapas/divers_inset_zoom.jpg" id=scale>    <h3> INTRODUÇÃO</h3> </section>
+    <section data-background="Mapas/divers2_inset_zoom1.jpg" id=scale>    <h3> INTRODUÇÃO</h3> </section>
+-->
+
+<!--/********!!!!!!!!!!!***************************************/
+<!--------------------CAPÍTULO 1 20 Objetivos gerais ---------------------> 
+    <!--colocar mais elegantemente o que vai fazer na tese - fazer isso pra responder isso e relacionar com isso pra entender aquilo-->
+<section data-background="Mapas/earth_opaco.jpg", id="Obj">
+                 <h3 style="width:250px"> OBJETIVOS</h3>
+   <br><br><p class="fragment" style="line-height:35px;font-size: 35px; text-shadow:2px 2px black; border:4px solid black;background-color:rgba(0,0,0,0.7)">Descrever as principais síndromes de distribuição geográfica das Aves amazônicas e relacioná-las com atributos ecológicos das espécies e de seus ambientes</p>
+<div class="fragment"><p style="line-height:30px; font-size:30px">/</p>
+    <p  style="line-height:30px; font-size:30px;border:4px solid black;background-color:rgba(0,0,0,0.7)"> Descrever as distribuições das Aves com base em mapas atualizados e estabelecer padrões de distribuição compartilhados</p></div>
+<div class="fragment"><p style="line-height:30px; font-size:30px">/</p>
+    <p style="line-height:30px; font-size:30px;border:4px solid black;background-color:rgba(0,0,0,0.7)"> Relacionar os padrões de distribuição com atributos auto-ecológicos e níveis de especialização ambiental</p></div>
+<div class="fragment"><p style="line-height:30px; font-size:30px">/</p>
+    <p style="line-height:30px; font-size:30px;border:4px solid black;background-color:rgba(0,0,0,0.7)"> Estabelecer os padrões de distribuição da diversidade ao longo do bioma e entre as áreas identificadas nos objetivos anteriores</p> </div>
+</section>
+    
+    
+<section data-background="Mapas/earth_opaco.jpg", id="Obj.">
+                 <h3 style="width:250px"> OBJETIVOS</h3>
+      <br><br><p style="line-height:35px;font-size: 35px; text-shadow:2px 2px black; border:4px solid black;background-color:rgba(0,0,0,0.7)">Descrever as principais síndromes de distribuição geográfica das Aves amazônicas e relacioná-las com atributos ecológicos das espécies e de seus ambientes</p>
+
+<div ><p style="line-height:30px; font-size:30px">Capítulo 1</p>
+    <p style="line-height:30px; font-size:30px;border:4px solid black;background-color:rgba(0,0,0,0.7)"> Descrever as distribuições das Aves com base em mapas atualizados e estabelecer padrões de distribuição compartilhados</p></div>
+<div><p style="line-height:30px; font-size:30px">Capítulo 2</p>
+    <p  style="line-height:30px; font-size:30px;border:4px solid black;background-color:rgba(0,0,0,0.7)"> Relacionar os padrões de distribuição com atributos auto-ecológicos e níveis de especialização ambiental</p></div>
+<div><p style="line-height:30px; font-size:30px">Capítulo 3</p>
+    <p style="line-height:30px; font-size:30px;border:4px solid black;background-color:rgba(0,0,0,0.7)"> Estabelecer os padrões de distribuição da diversidade ao longo do bioma e entre as áreas identificadas nos objetivos anteriores</p> </div>
+</section>
+<!--/********************************aaa*****aaa******aaa*************************************/
+<!--------------------CAPÍTULO 1 21 fora Justificativas -------------------
+<section data-background="Mapas/central_AE_eco.jpg", id="justificativas">
+                <h5> Padrões de distribuição geográfica de Aves na Amazônia </h5>
+                <h3 style="width:250px"> justificativas </h3>
+                <ul style="position: relative; top:150px" >
+                        <li class="fragment" style="background-color:rgba(38, 136, 94, 0.25)"> <p>Elementos de Terra Firme dominam a discussão biogeográfica</p></li>
+                        <li class="fragment" style="background-color:rgba(38, 136, 94, 0.25)"> <p>Dados genéticos / Taxonomia atualizada</p></li>
+                        <li class="fragment" style="background-color:rgba(38, 136, 94, 0.25)"><p> Dados ambientais remotos</p> </li>
+                        <li class="fragment" style="background-color:rgba(38, 136, 94, 0.25)"> <p> Ferramentas estatísticas espaciais </p></li>
+                        <li class="fragment" style="background-color:rgba(38, 136, 94, 0.25)"> <p> Foco nos padrões: sem processos <em>a priori</em> </p></li>
+                </ul>
+</section>  -->
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 22 Métodos --------------------->
+<section data-background="Mapas/earth_bac.amaz_400m.jpg" id="criterios">
+                <h3 style="width:250px"> MÉTODOS</h3>
+                <br><br><p style="font-size:45px"><a><b>Área de estudo</b></a></p>
+                <div class="fragment"><br><br><p  style="font-size:40px"><a>Critérios de inclusão</a></p>
+                    <ul >
+                            <li class="fragment" style=" background-color:rgba(38, 136, 94, 0.15)"> <p>residentes com ocorrência nas terras baixas amazônicas</p></li>
+                            <li class="fragment" style="font-size:20px; background-color:rgba(38, 136, 94, 0.15)"> <p><em></em> de outras regiões pertencentes a complexos de <em>taxa</em> tipicamente amazônicos </p></li>
+                            <li class="fragment" style="font-size:20px; background-color:rgba(38, 136, 94, 0.15)"> <p>espécies com variação geográfica descrita</p> </li> </ul> </div>
+</section>
+ <!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 23 BASE TAXON--------------------->
+    <section id="base_dados" >
+                 <h3 style="width:250px"> MÉTODOS</h3>
+                <br><p style="font-size:45px; z-index:2"><a><b>Base de dados</b></a></p>
+        <code style="position:absolute; top:50px; left:300px; background-color:rgba(49, 143, 178, 0.84); border: 5px solid black; font-size:35px; z-index:3;"> <b> Operational Taxonomic Unit - OTU</b></code>
+        <div class="fragment"> <img style="border:5px solid black; position:absolute; top:120px; left:-50px" Width="1100px" data-src="jmp1.jpg"> 
+                <code style="position:absolute; top:250px; left:0px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:35px; z-index:2">South American Classification Comittee SACC 2015/16</code>
+                <code style="position:absolute; top:350px; left:0px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:35px; z-index:2">Comitê Brasileiro de Registros Ornitológicos CBRO 2014/15</code>
+                <code style="position:absolute; top:450px; left:0px; background-color:rgba(68, 98, 132, 0.84); border: 5px solid black; font-size:35px; z-index:2">Handbook of the Birds of the World HBW (17 volumes)</code>   </div>
+        <div class="fragment">
+                <code style="position:absolute; top:550px; left:0px; background-color:rgba(75, 178, 49, 0.84); border: 5px solid black; font-size:40px; z-index:2">Stotz et al. 1996 +</code>
+                
+            </div>
+    </section>
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 24 Base GEOGRAF ---------------------> 
+<section data-background="Mapas/Rhegmatorhina_spp.jpg", id="base_geog">
+                <h3 style="width:250px"> MÉTODOS</h3>
+               <br><p style="font-size:45px; z-index:2"><a><b>Distribuição geográfica</b></a></p>
+
+
+<code class="fragment" style="position:absolute; top:200px;left:0px; background-color:rgba(170, 186, 43, 0.84); border: 5px solid black; font-size:35px">Ridgely/Natureserve/BirdLife Database</code>
+<code class="fragment" style="position:absolute; top:300px;left:0px; background-color:rgba(170, 186, 43, 0.84); border: 5px solid black; font-size:35px">Coleções Ornitológicas - INPA, MPEG, MZUSP, LSU...</code>
+<code class="fragment" style="position:absolute; top:400px;left:0px; background-color:rgba(170, 186, 43, 0.84); border: 5px solid black; font-size:35px">on-line databases - GBif/Xeno-canto/Avibase...</code>
+<code class="fragment" style="position:absolute; top:500px;left:0px; background-color:rgba(170, 186, 43, 0.84); border: 5px solid black; font-size:35px">revisões taxonômicas, filogeográficas, listas localidades...</code>
+<code class="fragment" style="position:absolute; top:600px;left:0px; background-color:rgba(170, 186, 43, 0.84); border: 5px solid black; font-size:35px">dados de campo MCH, CG, TL...</code>
+ </section>
+
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 25 BASE ECOLÓGICA--------------------->
+    <section data-background="diversidade/interior-floresta-emaranhad.jpg", id="base_eco">
+                <h3 style="width:250px"> MÉTODOS</h3>
+                <br><br><p style="font-size:30px"><a><b>Base de dados ecológicos</b></a></p>    
+               <br><br> <ul style="background-color:rgba(20, 82, 87, 0.2);line-height: 0.25; "> 
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)" > <p>Grau de especialização e respectivos ambientes</p></li>
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)"> <p>Guilda dietária, substrato florestal, etc.</p></li>
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)"> <p>Capacidade de dispersão (morfologia como <em>proxy</em>)</p></li>
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)"> <p>Variáveis derivadas (<em>e.g., range</em>)</p></li></ul>
+    </section>
+    <!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 25 BASE AMBIENTAL--------------------->
+    <section data-background="Mapas/var_amb_zoom.jpg", id="base_ambiental">
+                 <h3 style="width:250px"> MÉTODOS</h3>
+                <br><br><p style="font-size:30px"><a><b>Base de dados ambientais</b></a></p>
+        
+        <div class="fragment"> <code style="position:absolute; top:150px;left:0px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">SRTM</code >  
+            <img  style="position:absolute; top:150px;left:0px; border:4px solid black" width="500px" data-src="Mapas/var_amb_srtm_zoom.jpg">
+        </div>
+        <div class="fragment">  <code style="position:absolute; top:150px;left:500px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">EVI</code >  
+            <img style="position:absolute; top:150px;left:500px; border:4px solid black" width="500px" data-src="Mapas/var_amb_NDVI_zoom.jpg">
+        </div>
+        <div class="fragment">  <code style="position:absolute; top:350px;left:0px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">LIDAR</code >  
+            <img style="position:absolute; top:350px;left:0px; border:4px solid black" width="500px" data-src="Mapas/var_amb_Lidar_alt_flor_zoom.jpg">
+        </div>                
+        <div class="fragment">  <code style="position:absolute; top:350px;left:500px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">L-Band JERS</code >
+            <img style="position:absolute; top:350px;left:500px; border:4px solid black" width="500px" data-src="Mapas/var_amb_JERS_zoom_ARC.jpg">
+        </div>
+        <!--<div class="fragment">  <code style="position:absolute; top:550px;left:00px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">USGS - SA Ecological Systems<!-- Josse et. al 2003</code > 
+            <img style="position:absolute; top:550px;left:00px; border:4px solid black" width="500px" data-src="Mapas/var_amb_sa_ecosys_zoom.jpg">
+        </div>-->
+        <div class="fragment">  <code style="position:absolute; top:600px;left:600px; background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">...</code ></div>
+        
+    </section>    
+    <!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 25 BASE AMBIENTAL-2-------------------->
+    <section data-background="Mapas/var_amb_zoom.jpg", id="base_amb2">
+                <h3 style="width:250px"> MÉTODOS</h3>
+                <br><br><p style="font-size:30px"><a><b>Base de dados ambientais</b></a></p>
+        <div class="fragment">
+        <br> <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px;line-height: 0.25; "> 
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)" > <p>Clima - Precipitação, Temperatura, etc...</p></li>
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)"> <p>Solo, geomorfologia</p></li>
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)"> <p>Variáveis derivadas (e.g., rugosidade, HAND)</p></li>
+                    <li class="fragment" style="background-color:rgba(0,0,0,0.5)"> <p>Características da água (cor, dinâmica, etc.)</p></li></ul></div>
+    </section>    
+<!--/********************************************************************************/
+<!--------------------------PRODUTO--------------------->
+ <section data-background="Mapas/distrib_maps/ARCMAP/brutus.jpg" id="shape_office">
+              <BR>  <h3 style="width:250px; color:black; text-shadow:0px 0px white; background-color:#fff"> <B>PRODUTO #1</B></h3>
+                <br><br><p>"Shapefile" Natureserve original...</p>        
+ </section>
+ <section data-background="Mapas/distrib_maps/ARCMAP/melhorados.jpg" id="shape_office1">
+               <BR><h3 style="width:250px; color:black; text-shadow:0px 0px white; background-color:#fff"><B>PRODUTO #1</B></h3>
+               <br><br> <p>"Shapefile" após identificação das OTU</p>        
+ </section>
+
+    <section data-background="Mapas/distrib_maps/ARCMAP/TERRA-FIRME.jpg" id="shape_office2">
+               <BR><h3 style="width:250px; color:black; text-shadow:0px 0px white; background-color:#fff"><B>PRODUTO #1</B></h3>
+               <br><br> <p>"Shapefile" após classificação de ambientes (terra-firme)</p>        
+ </section>
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 27 CAP 1 obj.1 --------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="cap1_obj1">
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Padrões de distribuição geográfica das Aves amazônicas</a></p>
+<ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+    <p class="fragment" style="border:5px solid black;line-height:1.5">1.1) Identificar padrões de distribuição geográfica compartilhados em vários níveis hierárquicos;</p>
+</ul>
+<!--
+    <p class="fragment" style="border:5px solid black;line-height:1.5 "> 1.2) Enquadrar as AE neste sistema e compará-las entre si; Definir quais e quantos são os taxons diagnósticos destas unidades biogeográficas e o grau de concordância entre AE, ecoregiões e os padrões identificados neste estudo;</p>
+    <p class="fragment" style="border:5px solid black;line-height:1.5 "> 1.3) Definir os padrões emergentes que não concordam com as tradicionais AE e quais são os táxons que os suportam;</p>
+-->
+</section>
+    <!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 XX CAP 1 padrao aripuana / purus--------------------->
+    
+<section data-background="Mapas/earth_opaco.jpg"  id="padrao_aripuana">
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><p style="background-color: rgba(0,0,0,0.5)" ><a>Exemplos de padrão compartilhado</a></p>
+<div class="fragment">
+    <code style="position:absolute; top:120px;left:0px;
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">T. aethiops cplx.</code >
+    <code style="position:absolute; top:120px;left:500px;
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">Euchrepornis spp.</code >
+    <img  style="position:absolute; top:120px;left:0px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops cplx.jpg">
+    <img class="fragment " style="position:absolute; top:120px;left:0px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops-aripuana.jpg"></div>
+    
+<div class="fragment">  
+    <img  style="position:absolute; top:120px;left:500px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/Euchrepornis spodioptila cplx.jpg">
+    <img  class="fragment" style="position:absolute; top:120px;left:500px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/Euchrepornis-spodioptila-cut.jpg"></div>
+    <p class="fragment" style="position:absolute; top:170px; left:450px;background-color:black; border:4px solid black;">~100%</p>
+    
+    <div class="fragment">
+    <code style="position:absolute; top:400px;left:0px;
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">T. aethiops cplx.</code >
+    <code style="position:absolute; top:400px;left:500px;
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:25px; z-index:2">Frederickena cplx.</code >
+    <img  style="position:absolute; top:400px;left:0px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops cplx.jpg">
+    <img class="fragment " style="position:absolute; top:400px;left:0px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops-purus.jpg"></div>
+    
+<div class="fragment">  
+    <img  style="position:absolute; top:400px;left:500px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/Frederickena cplx.jpg">
+    <img  class="fragment" style="position:absolute; top:400px;left:500px; border:4px solid black" width="500px" data-src="Mapas/distrib_maps/ARCMAP/Frederickena-purus.jpg"></div>
+    <p class="fragment" style="position:absolute; top:530px;background-color:black; left:460px; border:4px solid black;">~90%</p>
+    
+</section>
+
+     
+<section data-background="Mapas/earth_opaco.jpg" id="cap1_obj1.2">
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Padrões de distribuição geográfica das Aves amazônicas</a></p>
+<ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+    <p style="border:5px solid black;line-height:1.5">1.1) Identificar padrões de distribuição geográfica compartilhados em vários níveis hierárquicos;</p>
+<p class="fragment" style="border:5px solid black;line-height:1.5 "> 1.2) Comparar as unidades biogeográficas AE e ecoregiões entre si e com padrões obtidos neste estudo</p>
+    <p class="fragment"> (estimativa de: riqueza total, espécies diagnósticas, grau de especialização ecológica, compartilhamento de táxons, distribuição das áreas de distribuição das OTU presentes, etc...)</p>
+    </ul>
+   <!-- <p class="fragment" style="border:5px solid black;line-height:1.5 "> 1.3) Definir os padrões emergentes que não concordam com as tradicionais AE e quais são os táxons que os suportam;</p>
+-->
+</section>
+    
+
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1  XX CAP 1 padrao sul amazonas--------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="padrao_S">
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><p style="background-color: rgba(0,0,0,0.5)"><a>Exemplos de padrão-focal para espécies de terra-firme</a></p>
+<div class="fragment"> <code style="position:absolute; top:100px;left:-100px;
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Padrão Sul Amazonas / Marañón</code >  
+    <img  style="position:absolute; top:100px;left:-100px; border:4px solid black" width="400px" data-src="Mapas/padrão_sul.jpg"></div>
+    
+<div class="fragment"> <code style="position:absolute; top:100px;left:280px;
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Rhegmatorhina cplx.</code >  
+    <img  style="position:absolute; top:100px;left:280px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Rhegmatorhina cplx.jpg">
+    <code style="position:absolute; top:100px;left:650px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">W. poecillinotus/vidua cplx.</code >  
+    <img style="position:absolute; top:100px;left:650px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/W.poecilinotus-vidua cplx.jpg">
+    <code style="position:absolute; top:300px;left:-100px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Thamnophilus aethiops cplx.</code >  
+    <img style="position:absolute; top:300px;left:-100px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops cplx.jpg">
+    <code style="position:absolute; top:300px;left:280px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Frederickena cplx.</code >  
+    <img style="position:absolute; top:300px;left:280px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Frederickena cplx.jpg">
+    <code style="position:absolute; top:300px;left:650px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Euchrepornis spp.</code >
+    <img style="position:absolute; top:300px;left:650px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Euchrepornis spodioptila cplx.jpg">
+    <code style="position:absolute; top:500px;left:280px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Myrmophylax atrothorax cplx.</code >
+    <img style="position:absolute; top:500px;left:280px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/M.atrothorax cplx.jpg">
+    <code style="position:absolute; top:500px;left:650px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Myrmelastes leucostigma cplx.</code >
+    <img style="position:absolute; top:500px;left:650px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Myrmelastes leucostigma cplx.jpg">
+    <code style="position:absolute; top:500px;left:-100px; 
+    background-color:rgba(38, 42, 37, 0.84); border: 5px solid black; font-size:15px; z-index:2">Hylophylax naevius cplx.</code >  
+    <img style="position:absolute; top:500px;left:-100px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/H.naevius cplx.jpg"></div>
+<div class="fragment"> 
+    <img style="position:absolute; top:100px;left:280px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Rhegmatorhina cut.jpg">
+    <img style="position:absolute; top:100px;left:650px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/W.poecilinotus-vidua-cut.jpg">
+    <img style="position:absolute; top:300px;left:-100px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops-cut.jpg">
+    <img style="position:absolute; top:300px;left:280px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Frederickena-cut.jpg">           <img style="position:absolute; top:300px;left:650px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Euchrepornis-spodioptila-cut.jpg">                  
+    <img style="position:absolute; top:500px;left:-100px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/H.naevius-cut.jpg">
+    <img style="position:absolute; top:500px;left:280px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/M.atrothorax-cut.jpg">
+    <img style="position:absolute; top:500px;left:650px; border:4px solid black" width="400px" data-src="Mapas/distrib_maps/ARCMAP/Myrmelastes-leucostigma-cut.jpg">  </div> </section>
+     
+     
+<section data-background="Mapas/earth_opaco.jpg" id="cap1_obj1.3">
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Padrões de distribuição geográfica das Aves amazônicas</a></p>
+<ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+    <p style="border:5px solid black;line-height:1.5">1.1) Identificar padrões de distribuição geográfica compartilhados em vários níveis hierárquicos;</p>
+<p  style="border:5px solid black;line-height:1.5 "> 1.2) Comparar as unidades biogeográficas AE e ecoregiões entre si e com padrões obtidos neste estudo</p>
+    <!--<p class="fragment"> (estimativa de: riqueza total, espécies diagnósticas, grau de especialização ecológica, compartilhamento de táxons, distribuição das áreas de distribuição das OTU presentes, etc...)</p>
+-->
+    
+    <p class="fragment" style="border:5px solid black;line-height:1.5 "> 1.3) Definir os padrões emergentes que não concordam com as tradicionais AE e quais são os táxons que os suportam;</p>
+</ul>
+-->
+</section>
+<section data-background="Mapas/Cohn-Haft_endemismo_AM1.jpg", id="hierarquia_Purus">
+                <h3 style="width:250px; background-color:#fff; color:black; text-shadow:0px 0px"> Parte 1</h3>
+</section>
+     
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 XX CAP 27 / ranking padrões--------------------->
+<!--
+     <section data-background="Mapas/earth_AE_ECO.jpg", id="hierarquia_Purus">
+                <h3 style="width:250px"> Parte 1</h3>
+               <br> <p style="position:relative; left:50px; line-height:27px;background-color: rgba(0,0,0,0.5)"><a>Hierarquização e comparação</a></p>
+<div class="fragment"><img  style="position:absolute; top:550px;left:0px; border:4px solid black" width="300px" data-src="Mapas/distrib_maps/ARCMAP/Frederickena cplx.jpg">
+</div>
+<div class="fragment"> <img style="position:absolute; top:550px;left:0px; border:4px solid black" width="300px" data-src="Mapas/distrib_maps/ARCMAP/Frederickena-purus.jpg"></div>
+
+<div class="fragment"><p>Amazônia</p>
+<p style="position:relative; left:50px; line-height:20px">Sul (Sul R.Amazonas) / SW </p>
+<p style="position:relative; left:100px; line-height:20px">"Southwestern Amazonian Moist Forests (Ecoregion Group)"</p>
+<p style="position:relative; left:150px; line-height:20px">AE Inambari</p>    
+<p style="position:relative; left:200px; line-height:20px">Interflúvio Madeira-Purus</p>
+<p style="position:relative; left:250px; line-height:20px">(Terra-firme)</p>
+<p style="position:relative; left:300px; line-height:25px; background-color: rgba(0,0,0,0.5)"><a>NT0157 - "Purus-Madeira Moist Forests"</a></p>
+<p style="position:relative; left:300px; line-height:20px">NT0166 - "Southeast Amazon Moist Forests"</p>
+<p style="position:relative; left:250px; line-height:20px">(Floresta-alagável)</p>
+<p style="position:relative; left:300px; line-height:20px">NT0141 - "Monte Alegre Varzea"</p>
+<p style="position:relative; left:300px; line-height:20px">NT0156 - "Purus Varzea" ...</p></div>
+    
+    
+</section>
+-->
+     
+<!--/********************************************************************************/
+<!--------------------------FORA  / ranking padrões2--------------------->
+    <!--section data-background="Mapas/earth_AE_ECO.jpg", id="hierarquia_Aripuana">
+                <h5> Padrões de distribuição geográfica de Aves na Amazônia </h5>
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><p ><a>Hierarquização e comparação</a></p>
+<div class="fragment"><img  style="position:absolute; top:500px;left:650px; border:4px solid black" width="300px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops cplx.jpg"></div>
+<div class="fragment"><img style="position:absolute; top:500px;left:650px; border:4px solid black" width="300px" data-src="Mapas/distrib_maps/ARCMAP/T.aethiops-aripuana.jpg"></div>
+<div class="fragment"><p>Amazônia</p>
+<p style="position:relative; left:50px; line-height:20px">Sul / SE</p>
+<p style="position:relative; left:100px; line-height:20px">"Southwestern Amazonian Moist Forests (Ecoregion Group)"</p>
+<p style="position:relative; left:150px; line-height:20px">(Terra-firme)</p>
+<p style="position:relative; left:200px; line-height:20px">NT0135 - "Madeira-Tapajós Moist Forests"</p> 
+<p style="position:relative; left:250px; line-height:20px">AE Rondônia</p>   
+    <p style="position:relative; left:300px; line-height:20px"><a>Interflúvio Madeira-Aripuanã</a></p>
+<p style="position:relative; left:200px; line-height:20px">(Floresta-alagável)</p>
+<p style="position:relative; left:250px; line-height:20px">NT0141 - "Monte Alegre Varzea"</p></div>
+</section> -->
+
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 XX CAP 1 obj.2 --------------------->
+<!--  
+     <section data-background="Mapas/earth_bac.amaz_400m.jpg" id="cap1_obj2">
+                <h3 style="width:250px"> Parte 1</h3>
+                <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Padrões gerais e recorrentes de distribuição geográfica compartilhados entre as Aves amazônicas</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px;">
+                    <p class="fragment" style="border:5px solid black;line-height:1.5 ">1.4) Quais são as escalas espaciais amazônicas para a delimitação de endemismos e quais são estes táxons?</p>
+                    <img style="position:absolute; top:450px; left:0px; border:4px solid black" width="350px" data-src="Mapas/distrib_maps/Picumnus_Myrmotherula1.jpg" class="fragment" >
+                    <p class="fragment" style="border:5px solid black;line-height:1.5 ">1.5) A delimitação de faunas distintas ocorre sempre em presença de barreiras geográficas evidentes? Onde não ocorrem barreiras na delimitação de faunas?</p>
+                    <img style="position:absolute; top:450px;left:600px; border:4px solid black" width="350px" data-src="Mapas/Naka2012-cut.jpg" class="fragment" >
+                </ul>
+ </section>
+-->
+ <!--/******************************29 CAP 2 2.1--------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="cap2.1">
+                 <h3 style="width:250px"> Parte 2</h3>
+                 <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Atributos taxonômicos e ecológicos associados a padrões compartilhados de distribuição geográfica</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+                    <p class="fragment" style="border:5px solid black;line-height:1.5 ">2.1) Características ou restrições ecológicas determinam tipos de distribuição específicas (e.g., tamanho, forma) ou padrões geográficos compartilhados?</p>
+                    <p class="fragment"></p>
+    </ul>
+<!--                <img class="fragment" width="250px" data-src="diversidade/Phaethornis.jpg" style="position:absolute; top:300px; left:0px">
+                    <img class="fragment" width="280px" data-src="Mapas/distrib_maps/ARCMAP/Phaethornis_hispidus.jpg"style="position:absolute; top:300px; left:300px">-->
+                <img class="fragment" width="200px" data-src="diversidade/D.kienerii_J.Tobias_ibc.lynxeds.com.jpg" style="position:absolute; top:450px; left:0px">
+                    <img class="fragment" width="400px" data-src="Mapas/distrib_maps/Dendroplex_kienerii.jpg"style="position:absolute; top:500px; left:300px">
+
+    </section>
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 30 CAP 2 2.2 --------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="cap2.2">
+                 <h3 style="width:250px"> Parte 2</h3>
+                 <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Atributos taxonômicos e ecológicos associados a padrões compartilhados de distribuição geográfica</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+                    <p class="fragment" style="border:5px solid black;line-height:1.5 ">2.2) Existem padrões de distribuição compartilhados associados a determinados ambientes amazônicos?</p></ul>
+    <div class="fragment current-visible">
+                        <img  width="300px" data-src="Mapas/distrib_maps/ARCMAP/Phaethornis_hispidus.jpg"style="position:absolute; top:450px; left:0px; border:4px solid black">
+                <img width="300px" data-src="diversidade/floresta_tapajos.jpg" style="position:absolute; top:450px; right:0px; border:4px solid black">
+       </div>
+    <div class="fragment"style="position:absolute; top:320px; left:0px"> <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:15px; line-height:10px; border:4px solid black; left:0px"><p>1.Florestas de terra-firme</p><p>1.1) floresta ombrófila densa</p><p>1.2) florestas condicionadas por fatores edáficos (campinaranas, “white sand forests”)</p><p>1.3) florestas semi-decíduas</p><p>1.4) florestas abertas e ambientes associados (mata de cipó, bambu, tabocal)</p> </ul></div>
+        <!--<img style="position:absolute; top:0px; right:-220px;border:4px solid black" width="200px" data-src="diversidade/L_iris.jpg"></div>
+    -->
+    </section>
+    <section data-background="Mapas/earth_opaco.jpg" id="cap2.2.1">
+                 <h3 style="width:250px"> Parte 2</h3>
+                 <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Atributos taxonômicos e ecológicos associados a padrões compartilhados de distribuição geográfica</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+                    <p  style="border:5px solid black;line-height:1.5 ">2.2) Existem padrões de distribuição compartilhados associados a determinados ambientes amazônicos?</p></ul>
+        <div  style="position:absolute; top:320px; left:50px"> <br><ul style="background-color:rgba(20, 82, 87, 0.2); font-size:15px; line-height:10px; border:4px solid black; left:0px"><p>2. Florestas sujeitas à influência de alagamento sazonal</p><p>2.2) florestas sujeitas à influência de alagamento sazonal</p><p>2.2.1) várzeas e suas várias classes sucessionais (tempo de exposição à água)</p><p>2.2.2) igapós e suas classes sucessionais</p></ul>
+       <!-- <img style="position:absolute; top:100px; right:-280px;border:4px solid black" width="250px" data-src="diversidade/Monasa_nigrifrons.jpg">
+-->
+        </div></section>
+<section data-background="Mapas/earth_opaco.jpg" id="cap2.2.2">
+                 <h3 style="width:250px"> Parte 2</h3>
+                 <br><p style="background-color:rgba(0,0,0,0.5)"><a>Atributos taxonômicos e ecológicos associados a padrões compartilhados de distribuição geográfica</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+                    <br><p style="border:5px solid black;line-height:1.5 ">2.2) Existem padrões de distribuição compartilhados associados a determinados ambientes amazônicos?</p></ul>
+    
+   <div  style="position:absolute; top:330px; left:50px"><ul style="background-color:rgba(20, 82, 87, 0.2); font-size:15px; line-height:10px; border:4px solid black; left:0px"><p>3) ambientes terrestres não florestais (campinas, savanas)</p><p>4) ambientes predominantemente aquáticos e praias arenosas</p> </ul>
+     <!--   <img style="position:absolute; top:50px; right:-350px;border:4px solid black" width="300px" data-src="diversidade/Elaenia_flavogaster.jpg">
+    <img style="position:absolute; top:140px; left:50px;border:4px solid black" width="300px" data-src="diversidade/R.niger.jpg">
+    --></div>
+</section>
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1 31 CAP 2.3 --------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="cap2.3">
+                <h3 style="width:250px"> Parte 2</h3>
+                 <br><br><p style="background-color:rgba(0,0,0,0.5)"><a>Atributos taxonômicos e ecológicos associados a padrões compartilhados de distribuição geográfica</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+                    <p class="fragment" style="border:5px solid black;line-height:1.5 ">2.3) Distribuições geográficas de especialistas em ambientes particulares são contempladas por AE ou ecoregiões? Existem padrões alternativos?</p></ul>
+    <div class="fragment">
+                <img  width="600px" data-src="Mapas/distrib_maps/ARCMAP/Pipras.jpg" style="position:absolute; top:400px; left:00px;border:4px solid black">
+        <code style="position:absolute; top:420px; left:350px;border:4px solid black; color:black; font-size:25px"><b>Pipra fasciicauda</b></code>
+        <img width="350px" data-src="diversidade/Pipra-fasciicauda.jpg" style="position:absolute; top:400px; right:00px">
+    </div>
+  </section>
+<!--/********************************************************************************/
+<!--------------------CAPÍTULO 1  --------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="cap3_obj1">
+                <h3 style="width:250px"> Parte 3</h3> 
+                <br><br><p><a>A distribuição da diversidade e sua relação com heterogeneidade ambiental</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">
+                    <p class="fragment" style="border:5px solid black;line-height:1.5 ">3.1) Quais os padrões emergentes de distribuição de diversidade ao longo do Bioma?</p>
+
+<img width="400px"class="fragment current-visible" style="position:absolute; top:350px; left:0px; border:4px solid black" data-src="Mapas/haffer_1978_color.jpg"> 
+<!--  <p class="fragment" style="border:5px solid black;line-height:1.5 ">3.3) Quais variáveis ambientais  descrevem satisfatoriamente padrões de riqueza de aves amazônicas?</p>
+-->
+                  </ul>
+    <aside class="notes">   </aside>
+</section>
+<!--/********************************************************************************/
+<!----------------------------------------------->
+<section data-background="Mapas/earth_opaco.jpg" id="cap3_obj2">
+                <h3 style="width:250px"> Parte 3</h3> 
+                <br><br><p><a>A distribuição da diversidade e sua relação com heterogeneidade ambiental</a></p>
+                <ul style="background-color:rgba(20, 82, 87, 0.2); font-size:18px; ">  
+                <p class="fragment" style="border:5px solid black;line-height:1.5 ">3.2) Como se distribuem as diversidades entre as AE e ecoregiões</p>
+                <p class="fragment" style="border:5px solid black;line-height:1.5 ">3.4) Qual o efeito da heterogeneidade ambiental sobre a distribuição da biodiversidade?</p></ul>
+    <img  class="fragment" width="400px" data-src="Mapas/divers3_inset_zoom1.jpg" style="position:absolute; top:450px; left:00px;border:4px solid black">
+        
+        <img class="fragment" width="400px" data-src="Mapas/divers2_inset_zoom1.jpg" style="position:absolute; top:450px; right:00px">
+<aside class="notes">
+</aside>
+</section>
+ <!--/********************************************************************************/
+                <!--------------------CAPÍTULO 1 RESUMO CONTRIBUIÇÔEs-------------------->
+<section data-background="diversidade/arara_trombetas.jpg" id="final">
+                <h5> Padrões de distribuição geográfica de Aves na Amazônia </h5>
+                <h3 style="width:250px"> Conclusão</h3> 
+                <br><br><p style="background-color:rgba(0,0,0,0.6)">Efeitos e contribuições esperados</p>
+                <ul style="background-color:rgba(0,0,0,0.6); font-size:18px; ">    
+                <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Produtos diretos: </p>
+                <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Banco de dados de bases distribucionais atualizado para OTU e corrigido espacialmente</p>
+                <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Banco de dados taxonômicos integrados entre fontes de informações baseadas em sistemas de classificação distintos</p>
+                    <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Descrição de padrões geográficos a  partir de técnicas espacialmente neutras</p></ul></section>
+        
+        
+<section data-background="diversidade/arara_trombetas.jpg" id="final1  ">
+                <h5> Padrões de distribuição geográfica de Aves na Amazônia </h5>
+                <h3 style="width:250px"> Conclusão</h3> 
+                <br><br><p style="background-color:rgba(0,0,0,0.6)">Efeitos e contribuições esperados</p>
+                <ul style="background-color:rgba(0,0,0,0.6); font-size:18px; ">            
+                <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Teste dos padrões consagrados, novos padrões a partir de critérios objetivos e parâmetros para sua comparação;</p>
+                <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Características ecológicas dos táxons e dos ambientes relacionadas com síndromes de distribuição geográfica;</p>
+                <p class="fragment" style="border:5px solid black;line-height:2; font-size:25px ">Avaliação dos efeitos de características taxonômicas e  heterogeneidade ambiental sobre a interpretação de padrões de distribuição da diversidade;</p>
+                    
+    </ul>
+<aside class="notes">
+</aside>
+</section>
+    
+<section data-background="diversidade/arara_trombetas.jpg" id= "final2">
+     <ul style="background-color:rgba(0,0,0,0.6); font-size:18px; ">     
+    <p  class="fragment" style="border:5px solid black;line-height:2; font-size:25px "> Atividades:</p>
+         <p  class="fragment" style="border:5px solid black;line-height:2; font-size:25px "><a>julho 2015 até o presente:</a> atualização do banco de dados OTU (~500 OTU revisadas) e confecção dos mapas (shapefile) piloto da família Thamnophilidae (~60 shapes)</p>
+        
+        <p  class="fragment" style="border:5px solid black;line-height:2; font-size:25px "><a>julho 2015:</a> 2 apresentações orais no Congresso Brasileiro de Ornitologia / Neotropical Ornithological Congress - Manaus 2015:
+        "Landscape perception and the value of secondary forest for Atlantic Forest birds" e "Fatores históricos, espaciais e ecológicos determinantes da composição das comunidades de um trecho do médio Rio Madeira, RO"</p>
+         
+        <p  class="fragment" style="border:5px solid black;line-height:1.8em; font-size:25px "><a>novembro 2015:</a> disciplina "Introdução ao SIG" Bruce Nelson (aprovado A)</p>
+        
+         <p  class="fragment" style="border:5px solid black;line-height:2; font-size:25px "><a>fevereiro 2016:</a> artigo submetido (co-autor) para Bird Conservation International - "Population densities of Red-billed Curassow <i>Crax blumenbachii </i>in the northern Atlantic Forest" (BCI-MP-2016-0020)  </p>   </ul>
+        
+        </section>
+        
+        
+        
+        <section data-background="diversidade/capa_title.jpg",          id="the_end">
+              <h1>Obrigado!</h1>      
+        
+</section>
+    
+ 
+			</div>
+
+		</div>
+
+		<script src="lib/js/head.min.js"></script>
+		<script src="js/reveal.js"></script>
+
+<script>    Reveal.initialize({ //<<!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!MIRA!!!
+
+			// Full list of configuration options available at:
+			// https://github.com/hakimel/reveal.js#configuration
+
+				
+           slideNumber: 'c/t', //<!-- aqui está o segredo do marcador de páginas --> 
+                controls: true,
+				progress: true,
+				history: true,
+				center: false,// centralização do conteúdo na tela?
+                viewDistance: 5,// n de slides no painel - acho que n de slides carregando src
+
+				transition: 'fade', // none/fade/slide/convex/concave/zoom
+
+				// Optional reveal.js plugins
+				dependencies: [
+					{ src: 'lib/js/classList.js', condition: function() { return !document.body.classList; } },
+					{ src: 'plugin/markdown/marked.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
+					{ src: 'plugin/markdown/markdown.js', condition: function() { return !!document.querySelector( '[data-markdown]' ); } },
+					{ src: 'plugin/highlight/highlight.js', async: true, callback: function() { hljs.initHighlightingOnLoad(); } },
+					{ src: 'plugin/zoom-js/zoom.js', async: true },
+					{ src: 'plugin/notes/notes.js', async: true }
+				]
+			});
+
+		</script>
+
+	</body>
+</html>
